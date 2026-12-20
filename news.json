@@ -1,19 +1,99 @@
 [
   {
     "source": "CNN Türk",
-    "title": "SON DAKİKA | Van'da 5.7 büyüklüğünde deprem! Bakan Çiftçi'den açıklama: 27 ihbar alındı",
+    "title": "SON DAKİKA | Van'da 5.7 büyüklüğünde deprem! Van Valisi Balcı: Can kaybı yok",
     "link": "https://www.cnnturk.com/turkiye/son-dakika-vanda-5-7-buyuklugunde-deprem-3509376",
-    "timestamp": 1797732589.0,
-    "datetime_str": "2026-12-20 02:09:49",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "timestamp": 1797739941.0,
+    "datetime_str": "2026-12-20 04:12:21",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
     "title": "Prof. Dr. Üşümezsoy’dan CNN TÜRK'te korkutan Van depremi uyarısı: \"Daha büyük kırılmalar yapabilir\"",
     "link": "https://www.cnnturk.com/turkiye/prof-dr-usumezsoydan-cnn-turkte-korkutan-van-depremi-uyarisi-daha-buyuk-kirilmalar-yapabilir-3509379",
-    "timestamp": 1797732014.0,
-    "datetime_str": "2026-12-20 02:00:14",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "timestamp": 1797735675.0,
+    "datetime_str": "2026-12-20 03:01:15",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Aydınlık",
+    "title": "Bülent Ersoy, Diyarbakır’ın güzelliğine hayran kaldı",
+    "link": "https://www.aydinlik.com.tr/haber/bulent-ersoydan-diyarbakira-ovgu-604406",
+    "timestamp": 1797732900.0,
+    "datetime_str": "2026-12-20 02:15:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Aydınlık",
+    "title": "Manisa'da borç anlaşmazlığıyla başlayan kavga can aldı",
+    "link": "https://www.aydinlik.com.tr/haber/manisa-saruhanlida-silahli-kavga-bir-kisi-oldu-604405",
+    "timestamp": 1797732146.0,
+    "datetime_str": "2026-12-20 02:02:26",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "NTV",
+    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 20 Aralık 2026",
+    "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-20-aralik-2026-1756342",
+    "timestamp": 1797732000.0,
+    "datetime_str": "2026-12-20 02:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Diken",
+    "title": "Okumaya değer üç kitap eleştirisi",
+    "link": "https://www.diken.com.tr/okumaya-deger-uc-kitap-elestirisi-34/?utm_source=rss&utm_medium=rss&utm_campaign=okumaya-deger-uc-kitap-elestirisi-34",
+    "timestamp": 1797732000.0,
+    "datetime_str": "2026-12-20 02:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Karar",
+    "title": "Duygu Sarışın evlilik yolunda ilk adımı attı: Damat adayı dünyaca ünlü bilim insanı çıktı",
+    "link": "https://www.karar.com/hayat-haberleri/duygu-sarisin-evlilik-yolunda-ilk-adimi-atti-damat-adayi-dunyaca-unlu-2091406",
+    "timestamp": 1797732000.0,
+    "datetime_str": "2026-12-20 02:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Milliyet",
+    "title": "Van'ın Muradiye ilçesinde 5,7'lik deprem! Siyasilerden peş peşe Van depremi mesajı",
+    "link": "https://www.milliyet.com.tr/gundem/vanin-muradiye-ilcesinde-5-7lik-deprem-siyasilerden-pes-pese-van-depremi-mesaji-7725252",
+    "timestamp": 1797731790.0,
+    "datetime_str": "2026-12-20 01:56:30",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Milliyet",
+    "title": "Manisa’da 'borç' kavgası ölümle bitti: Amca, yeğen katili oldu",
+    "link": "https://www.milliyet.com.tr/gundem/manisada-borc-kavgasi-olumle-bitti-amca-yegen-katili-oldu-7725266",
+    "timestamp": 1797731636.0,
+    "datetime_str": "2026-12-20 01:53:56",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "Evrensel’in manşeti: Vatan, millet, Brüksel",
+    "link": "https://www.evrensel.net/haber/6014725/evrensel-in-manseti-vatan-millet-bruksel?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797731400.0,
+    "datetime_str": "2026-12-20 01:50:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Karar",
+    "title": "1970'lerin yol tasarımı günümüzde kaldırım kaosunu büyütüyor",
+    "link": "https://www.karar.com/guncel-haberler/kaldirim-isgali-nedir-kaldirim-ihlali-nasil-onlenir-kaldirima-scooter-2091408",
+    "timestamp": 1797731355.0,
+    "datetime_str": "2026-12-20 01:49:15",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Milliyet",
+    "title": "'Dur’ ihtarına uymayıp alkolmetreyi üflemeyen sürücüye 350 bin TL ceza",
+    "link": "https://www.milliyet.com.tr/gundem/dur-ihtarina-uymayip-alkolmetreyi-uflemeyen-surucuye-350-bin-tl-ceza-7725265",
+    "timestamp": 1797731252.0,
+    "datetime_str": "2026-12-20 01:47:32",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -21,7 +101,39 @@
     "link": "https://www.cnnturk.com/turkiye/van-muradiyede-deprem-vanda-deprem-mi-oldu-nerede-kac-siddetinde-20-aralik-2026-kandilli-rasathanesi-afad-son-depremler-listesi-3509377",
     "timestamp": 1797730954.0,
     "datetime_str": "2026-12-20 01:42:34",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Sözcü Spor",
+    "title": "Son dakika...Muğla ve Van'da art arda depremler",
+    "link": "https://www.sozcu.com.tr/son-dakika-mugla-da-4-0-buyuklugunde-deprem-p392064",
+    "timestamp": 1797730902.0,
+    "datetime_str": "2026-12-20 01:41:42",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Karar",
+    "title": "Türkiye asgari ücrette Bulgaristan'ın altına geriledi",
+    "link": "https://www.karar.com/guncel-haberler/dunyada-asgari-ucret-ne-kadar-turkiyede-asgari-ucret-kac-euro-turkiye-2091407",
+    "timestamp": 1797729360.0,
+    "datetime_str": "2026-12-20 01:16:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Türkiye Gazetesi",
+    "title": "Made in EU fırsata dönebilir!",
+    "link": "https://www.turkiyegazetesi.com.tr/ekonomi/made-in-eu-firsata-donebilir-ekonomist-eski-savunma-sanayisini-ornek-gosterdi-1837040",
+    "timestamp": 1797729200.0,
+    "datetime_str": "2026-12-20 01:13:20",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Karar",
+    "title": "Anadolu’nun geleneksel yöntemi: Kantaron yağının faydaları nelerdir?",
+    "link": "https://www.karar.com/saglik-haberleri/anadolunun-geleneksel-yontemi-kantaron-yaginin-faydalari-nelerdir-2091405",
+    "timestamp": 1797729176.0,
+    "datetime_str": "2026-12-20 01:12:56",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -29,7 +141,7 @@
     "link": "https://www.cnnturk.com/magazin/guller-ve-gunahlar-47-bolum-fragmani-izle-kanal-d-murat-yildirim-ve-cemre-bayselli-guller-ve-gunahlar-47-bolum-fragmani-yayinlandi-mi-3509358",
     "timestamp": 1797728661.0,
     "datetime_str": "2026-12-20 01:04:21",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -37,7 +149,7 @@
     "link": "https://www.cnnturk.com/magazin/guller-ve-gunahlar-46-bolum-izle-kanal-d-full-hd-murat-yildirim-ve-cemre-bayselli-guller-ve-gunahlar-46-bolum-izleme-ekrani-3509343",
     "timestamp": 1797728657.0,
     "datetime_str": "2026-12-20 01:04:17",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -45,7 +157,607 @@
     "link": "https://www.cnnturk.com/magazin/masterchef-eleme-adayi-19-aralik-2026-masterchefte-eleme-adayi-kim-oldu-dokunulmazlik-oyununu-hangi-takim-kazandi-3509326",
     "timestamp": 1797728603.0,
     "datetime_str": "2026-12-20 01:03:23",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Habertürk",
+    "title": "Van Muradiye'de 5.7 büyüklüğünde deprem",
+    "link": "https://www.haberturk.com/gundem/son-dakika-van-da-57-buyuklugunde-deprem-3936351",
+    "timestamp": 1797728487.0,
+    "datetime_str": "2026-12-20 01:01:27",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "‘Gerçekçi bir Türkiye algısı’ ve dezenformasyonla mücadele bütçesi dikkat çekti: Milyarlık iletişim bütçesi",
+    "link": "https://www.cumhuriyet.com.tr/turkiye/gercekci-bir-turkiye-algisi-ve-dezenformasyonla-mucadele-butcesi-dikkat-cekti-milyarlik-iletisim-butcesi-2566454",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Türkiye Denizcilik İşletmeleri’nden (TDİ) gelen yanıtlar dikkat çekti: Limanlarda garip işler",
+    "link": "https://www.cumhuriyet.com.tr/turkiye/turkiye-denizcilik-isletmeleri-nden-tdi-gelen-yanitlar-dikkat-cekti-limanlarda-garip-isler-2566455",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Milyonlarca liralık harcama var ama toplantı bile yok: Olimpiyatlık rekor!",
+    "link": "https://www.cumhuriyet.com.tr/turkiye/milyonlarca-liralik-harcama-var-ama-toplanti-bile-yok-olimpiyatlik-rekor-2566457",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "ÇYDD ve ÇEV’e yönelik kumpasın idari ve mali boyutu Yargıtay’da incelenecek: Laik eğitimi tasfiye kumpası",
+    "link": "https://www.cumhuriyet.com.tr/turkiye/cydd-ve-cev-e-yonelik-kumpasin-idari-ve-mali-boyutu-yargitay-da-incelenecek-laik-egitimi-tasfiye-kumpasi-2566458",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Sayıştay raporunda KTÜ’nün döner sermayesinin 701 milyon TL zarar ettiği öğrenildi: Yedi araç kayıp",
+    "link": "https://www.cumhuriyet.com.tr/turkiye/sayistay-raporunda-ktu-nun-doner-sermayesinin-701-milyon-tl-zarar-ettigi-ogrenildi-yedi-arac-kayip-2566466",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Atakum’da işçiler oturma eylemi yaptı",
+    "link": "https://www.cumhuriyet.com.tr/turkiye/atakum-da-isciler-oturma-eylemi-yapti-2566467",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Yenidoğan çetesi mağduru olduklarını iddia eden ailenin mücadelesi: Ayaz bebek için adalet",
+    "link": "https://www.cumhuriyet.com.tr/turkiye/yenidogan-cetesi-magduru-olduklarini-iddia-eden-ailenin-mucadelesi-ayaz-bebek-icin-adalet-2566469",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Ankara’da bakımsız bırakılan üç tarihi ev yandı: ‘Yetki krizi yıkım getirdi’",
+    "link": "https://www.cumhuriyet.com.tr/kultur-sanat/ankara-da-bakimsiz-birakilan-uc-tarihi-ev-yandi-yetki-krizi-yikim-getirdi-2566474",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Çocuklarda DEHB belirtilerinin erken fark edilmesinde öğretmenlerin rolü büyük: Sessiz öğrencileri gözden kaçırmayın",
+    "link": "https://www.cumhuriyet.com.tr/saglik/cocuklarda-dehb-belirtilerinin-erken-fark-edilmesinde-ogretmenlerin-rolu-buyuk-sessiz-ogrencileri-gozden-kacirmayin-2566471",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Hareketsizlik ve uyku düzensizliği olumsuz etkiliyor: Kış geldi, bel ağrıları arttı",
+    "link": "https://www.cumhuriyet.com.tr/saglik/hareketsizlik-ve-uyku-duzensizligi-olumsuz-etkiliyor-kis-geldi-bel-agrilari-artti-2566472",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Nem kaybı ve doğru bilinen yanlışlar egzama ve lekelenmelere yol açabilir: Soğuk hava cildi zorluyor",
+    "link": "https://www.cumhuriyet.com.tr/saglik/nem-kaybi-ve-dogru-bilinen-yanlislar-egzama-ve-lekelenmelere-yol-acabilir-soguk-hava-cildi-zorluyor-2566473",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Brüksel’de vahşi Batı - Belçika'dan Erdinç Utku",
+    "link": "https://www.cumhuriyet.com.tr/pazar-yazilari/bruksel-de-vahsi-bati-belcika-dan-erdinc-utku-2566461",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "İyi akşamlar Ottawa! - Kanada'dan Mahmut Şenol",
+    "link": "https://www.cumhuriyet.com.tr/pazar-yazilari/iyi-aksamlar-ottawa-kanada-dan-mahmut-senol-2566462",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Paris’te Noel ışıklarının ardında laiklik tartışması - Fransa'dan Süleyman Tosunoğlu",
+    "link": "https://www.cumhuriyet.com.tr/pazar-yazilari/paris-te-noel-isiklarinin-ardinda-laiklik-tartismasi-fransa-dan-suleyman-tosunoglu-2566464",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Ey danışman danışman, hanginize danışam?",
+    "link": "https://www.cumhuriyet.com.tr/yazarlar/ahmet-tan/ey-danisman-danisman-hanginize-danisam-2566453",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Hapishane mi işkencehane mi?",
+    "link": "https://www.cumhuriyet.com.tr/yazarlar/emre-kongar/hapishane-mi-iskencehane-mi-2566433",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Ülkemin yün yeleklileri birleşin!",
+    "link": "https://www.cumhuriyet.com.tr/yazarlar/isil-ozgenturk/ulkemin-yun-yeleklileri-birlesin-2566445",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Peygamberlerin Japonya seferi",
+    "link": "https://www.cumhuriyet.com.tr/yazarlar/mine-g-kirikkanat/peygamberlerin-japonya-seferi-2566444",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "İsrail’de maskeli baloya devam",
+    "link": "https://www.cumhuriyet.com.tr/yazarlar/nilgun-cerrahoglu/israil-de-maskeli-baloya-devam-2566443",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "İttifak spekülasyonlarına birkaç söz",
+    "link": "https://www.cumhuriyet.com.tr/yazarlar/orhan-bursali/ittifak-spekulasyonlarina-birkac-soz-2566442",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Roma tatili",
+    "link": "https://www.cumhuriyet.com.tr/yazarlar/zeynep-oral/roma-tatili-2566447",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Soğuk duş",
+    "link": "https://www.cumhuriyet.com.tr/yazarlar/ebru-kilicoglu/soguk-dus-2566449",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Şecaat arz ederken... (1)",
+    "link": "https://www.cumhuriyet.com.tr/yazarlar/ozdemir-ince/secaat-arz-ederken-1-2566438",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "İktidar ile sermayenin masasından dağıtılan yoksulluk",
+    "link": "https://www.cumhuriyet.com.tr/yazarlar/zulal-kalkandelen/iktidar-ile-sermayenin-masasindan-dagitilan-yoksulluk-2566435",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Cumhuriyet",
+    "title": "Meclis başkanından Vahdettin’in kabrine ziyaret (2) - Düşen maskeler...",
+    "link": "https://www.cumhuriyet.com.tr/yazarlar/alev-coskun/meclis-baskanindan-vahdettin-in-kabrine-ziyaret-2-dusen-maskeler-2566441",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Hangi dua",
+    "link": "https://www.yenisafak.com/yazarlar/hayreddin-karaman/hangi-dua-4884246",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Yemekle oyun olmaz",
+    "link": "https://www.yenisafak.com/gundem/yemekle-oyun-olmaz-4884247",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Güneyde kuraklık kuzeyde taşkın",
+    "link": "https://www.yenisafak.com/gundem/guneyde-kuraklik-kuzeyde-taskin-4884248",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Ben bülbülem hasretem şol gülzâra",
+    "link": "https://www.yenisafak.com/yazarlar/ismail-kilicarslan/ben-bulbulem-hasretem-sol-gulzara-4884250",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "6.5 yılın ardından Türkiye’ye iade",
+    "link": "https://www.yenisafak.com/gundem/65-yilin-ardindan-turkiyeye-iade-4884252",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Sınır aşan suçlara ortak kıskaç",
+    "link": "https://www.yenisafak.com/gundem/sinir-asan-suclara-ortak-kiskac-4884254",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Vatandaştan CİMER'e teşekkür",
+    "link": "https://www.yenisafak.com/gundem/vatandastan-cimere-tesekkur-4884255",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Saklı lezzetler ülkesinin iki kahvaltılığı: Dartı ve Tonya tereyağı",
+    "link": "https://www.yenisafak.com/yazarlar/yasar-sungu/sakli-lezzetler-ulkesinin-iki-kahvaltiligi-darti-ve-tonya-tereyagi-4884256",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Fon krizine karşı 20 maddelik reçete",
+    "link": "https://www.yenisafak.com/ekonomi/fon-krizine-karsi-20-maddelik-recete-4884258",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Teknoloji üretene 141 milyon TL",
+    "link": "https://www.yenisafak.com/ekonomi/teknoloji-uretene-141-milyon-tl-4884259",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Jeoekonomik fragmantasyon: Türkiye’nin Meksikalaştırılması",
+    "link": "https://www.yenisafak.com/yazarlar/yusuf-dinc/jeoekonomik-fragmantasyon-turkiyenin-meksikalastirilmasi-4884261",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Otel tapularına turizm şerhi",
+    "link": "https://www.yenisafak.com/ekonomi/otel-tapularina-turizm-serhi-4884262",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Yumaklı: Çiftçinin de kamunun da zararı yok",
+    "link": "https://www.yenisafak.com/ekonomi/yumakli-ciftcinin-de-kamunun-da-zarari-yok-4884264",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Rusya'ya ihracatta 2027 belgeleri hazır",
+    "link": "https://www.yenisafak.com/ekonomi/rusyaya-ihracatta-2027-belgeleri-hazir-4884265",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Sosyal yardımdan beyin göçüne uzanan eylem planlarının analizi",
+    "link": "https://www.yenisafak.com/yazarlar/ahmet-unlu/sosyal-yardimdan-beyin-gocune-uzanan-eylem-planlarinin-analizi-4884267",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "5G ve 6G’de iki güçlü fırsat",
+    "link": "https://www.yenisafak.com/teknoloji/5g-ve-6gde-iki-guclu-firsat-4884268",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Geleceğin tedarikçileri ChainUp'ta",
+    "link": "https://www.yenisafak.com/ekonomi/gelecegin-tedarikcileri-chainupta-4884269",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Üç aylar iklimi: Manevî direniş, diriliş ve varoluş mevsimi",
+    "link": "https://www.yenisafak.com/yazarlar/yusuf-kaplan/uc-aylar-iklimi-manevi-direnis-dirilis-ve-varolus-mevsimi-4884270",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Uzakdoğu’ya şantaj yaptı",
+    "link": "https://www.yenisafak.com/gundem/uzakdoguya-santaj-yapti-4884271",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "BM’de Genel Sekreter belirsizliği",
+    "link": "https://www.yenisafak.com/gundem/bmde-genel-sekreter-belirsizligi-4884272",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Rusya’nın asker kaybı 1.7 milyona yaklaştı",
+    "link": "https://www.yenisafak.com/gundem/rusyanin-asker-kaybi-17-milyona-yaklasti-4884273",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Eisenkot, ateşkeste de Netanyahu’yu suçladı",
+    "link": "https://www.yenisafak.com/dunya/eisenkot-ateskeste-de-netanyahuyu-sucladi-4884274",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Gazze’ye katil robot pazarlığı",
+    "link": "https://www.yenisafak.com/dunya/gazzeye-katil-robot-pazarligi-4884275",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "AK Parti’nin oyları neden düşmüyor?",
+    "link": "https://www.yenisafak.com/yazarlar/ihsan-aktas/ak-partinin-oylari-neden-dusmuyor-4884276",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Bebekler bu kışı çıkarabilir mi: Gazze'de soğuktan ölüyorlar",
+    "link": "https://www.yenisafak.com/dunya/bebekler-bu-kisi-cikarabilir-mi-gazzede-soguktan-oluyorlar-4884278",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Brezilyalı bir çöpçü bizi nasıl çözdü?",
+    "link": "https://www.yenisafak.com/yazarlar/ersin-celik/brezilyali-bir-copcu-bizi-nasil-cozdu-4884279",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "150 yıllık birikimle yeni anayasa",
+    "link": "https://www.yenisafak.com/gundem/150-yillik-birikimle-yeni-anayasa-4884280",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "F-35’lerde operasyonel süreç 18 ay",
+    "link": "https://www.yenisafak.com/gundem/f-35lerde-operasyonel-surec-18-ay-4884281",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Türkiyesiz Akdeniz hesabı tutmaz",
+    "link": "https://www.yenisafak.com/gundem/turkiyesiz-akdeniz-hesabi-tutmaz-4884282",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Merhum Orhan Okay Hoca’nın isâbetli bir Mevlânâ değerlendirmesi",
+    "link": "https://www.yenisafak.com/yazarlar/dursun-gurlek/merhum-orhan-okay-hocanin-isabetli-bir-mevlana-degerlendirmesi-4884283",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "“Ne bedenini kımıldat ne ruhunu”",
+    "link": "https://www.yenisafak.com/yazarlar/fatma-barbarosoglu/ne-bedenini-kimildat-ne-ruhunu-4884284",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "En az 20 hastane cinsiyet ameliyatı yaptı",
+    "link": "https://www.yenisafak.com/gundem/en-az-20-hastane-cinsiyet-ameliyati-yapti-4884285",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "“Matruşka bebek” gibi açıldıkça açılıyor!",
+    "link": "https://www.yenisafak.com/yazarlar/abdullah-muradoglu/matruska-bebek-gibi-acildikca-aciliyor-4884286",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "CHP'den Nuri Aslan'a davet",
+    "link": "https://www.yenisafak.com/gundem/chpden-nuri-aslana-davet-4884287",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Yeni Parti'de Diyarbakır rahatsızlığı",
+    "link": "https://www.yenisafak.com/gundem/yeni-partide-diyarbakir-rahatsizligi-4884288",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "İmamoğlu’na ‘Kayağa gitme’ dedim dinlemedi",
+    "link": "https://www.yenisafak.com/gundem/imamogluna-kayaga-gitme-dedim-dinlemedi-4884289",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "İzmir’e acil müdahale",
+    "link": "https://www.yenisafak.com/gundem/izmire-acil-mudahale-4884290",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Matbaayı kaçırdık yapay zekâyı da mı kaçıracağız?",
+    "link": "https://www.yenisafak.com/hayat/matbaayi-kacirdik-yapay-zekayi-da-mi-kaciracagiz-4884291",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Mide kanserinde immünoterapiyle önemli başarı",
+    "link": "https://www.yenisafak.com/hayat/mide-kanserinde-immunoterapiyle-onemli-basari-4884292",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Mamografide gözden kaçanı yerli yapay zeka yakalıyor",
+    "link": "https://www.yenisafak.com/hayat/mamografide-gozden-kacani-yerli-yapay-zeka-yakaliyor-4884293",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Umut verici ama temkinli olmalıyız",
+    "link": "https://www.yenisafak.com/hayat/umut-verici-ama-temkinli-olmaliyiz-4884294",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Yeni Şafak",
+    "title": "Bebekler bu kışı çıkarabilir mi",
+    "link": "https://www.yenisafak.com/galeri/gundem/bebekler-bu-kisi-cikarabilir-mi-4884295",
+    "timestamp": 1797728400.0,
+    "datetime_str": "2026-12-20 01:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Karar",
+    "title": "Metrelerce havaya uçup asfalta çakıldılar",
+    "link": "https://www.karar.com/karar-tv/sultanbeylide-trafik-kazasi-nerede-oldu-kazada-yaralananlarin-kimler-kaza-ani-2091404",
+    "timestamp": 1797727616.0,
+    "datetime_str": "2026-12-20 00:46:56",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Türkiye Gazetesi",
+    "title": "KİRAYA ÇIKACAKLAR DİKKAT",
+    "link": "https://www.turkiyegazetesi.com.tr/ekonomi/kayit-disi-aracilara-ve-makyajli-dairelere-dikkat-donusume-girecek-evi-kiraya-veriyor-1837034",
+    "timestamp": 1797727404.0,
+    "datetime_str": "2026-12-20 00:43:24",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Aydınlık",
+    "title": "Latife Tekin’in edebiyat yolculuğu belgesel ve söyleşiyle ele alındı",
+    "link": "https://www.aydinlik.com.tr/haber/latife-tekinin-edebiyat-yolculugu-istanbul-kitap-fuarinda-604404",
+    "timestamp": 1797726600.0,
+    "datetime_str": "2026-12-20 00:30:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Habertürk",
+    "title": "Netanyahu’nun çağrısıyla sokağa döküldüler",
+    "link": "https://www.haberturk.com/dunya/netanyahunun-cagrisiyla-sokaga-dokulduler-3936349",
+    "timestamp": 1797726423.0,
+    "datetime_str": "2026-12-20 00:27:03",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Aydınlık",
+    "title": "Deprem deneyimi Erzincan’ın şehirleşme anlayışını değiştirdi",
+    "link": "https://www.aydinlik.com.tr/haber/erzincanda-yatay-mimari-ve-duzenli-sehirlesme-604403",
+    "timestamp": 1797725700.0,
+    "datetime_str": "2026-12-20 00:15:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Karar",
+    "title": "Çanakkale Köprüsü'nü İstanbul'a bağlayan dev proje şekilleniyor: Sadece 2 saat sürecek",
+    "link": "https://www.karar.com/guncel-haberler/kinali-malkara-otoyolu-ne-zaman-acilacak-istanbul-canakkale-otoyolla-2091403",
+    "timestamp": 1797725640.0,
+    "datetime_str": "2026-12-20 00:14:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Türkiye Gazetesi",
+    "title": "Tek uçak, tek sorti, tek atış, dört vuruş",
+    "link": "https://www.turkiyegazetesi.com.tr/teknoloji/tek-ucak-tek-sorti-tek-atis-dort-vurus-aselsanin-tolun-fsinden-govde-gosterisi-1837052",
+    "timestamp": 1797725425.0,
+    "datetime_str": "2026-12-20 00:10:25",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -53,7 +765,15 @@
     "link": "https://www.cnnturk.com/turkiye/sond-akika-kirmizi-bultenle-araniyordu-suc-orgutu-elebasi-lider-camgoz-turkiyeye-getirildi-3509375",
     "timestamp": 1797724964.0,
     "datetime_str": "2026-12-20 00:02:44",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Aydınlık",
+    "title": "Süleyman Şahan’dan Genel Kurul kürsüsünde İmamoğlu pankartı",
+    "link": "https://www.aydinlik.com.tr/haber/suleyman-sahan-tbmm-kursusune-imamoglu-pankartiyla-cikti-604402",
+    "timestamp": 1797724943.0,
+    "datetime_str": "2026-12-20 00:02:23",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -61,31 +781,7 @@
     "link": "https://www.cnnturk.com/video/turkiye/lastikciden-sonra-oto-servis-skandali-3509374",
     "timestamp": 1797724849.0,
     "datetime_str": "2026-12-20 00:00:49",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "CNN Türk",
-    "title": "İSTANBUL ANADOLU SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU",
-    "link": "https://www.cnnturk.com/resmi-ilanlar/istanbul-anadolu-sulh-hukuk-mahkemesi-satis-memurlugu-3509268",
-    "timestamp": 1797724843.0,
-    "datetime_str": "2026-12-20 00:00:43",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "CNN Türk",
-    "title": "BAKIRKÖY 52. ASLİYE CEZA MAHKEMESİ",
-    "link": "https://www.cnnturk.com/resmi-ilanlar/bakirkoy-52-asliye-ceza-mahkemesi-3509267",
-    "timestamp": 1797724843.0,
-    "datetime_str": "2026-12-20 00:00:43",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "CNN Türk",
-    "title": "BAKIRKÖY 19. AĞIR CEZA MAHKEMESİ",
-    "link": "https://www.cnnturk.com/resmi-ilanlar/bakirkoy-19-agir-ceza-mahkemesi-3509266",
-    "timestamp": 1797724843.0,
-    "datetime_str": "2026-12-20 00:00:43",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -93,7 +789,111 @@
     "link": "https://www.cnnturk.com/resmi-ilanlar/agri-sulh-hukuk-mahkemesi-3509265",
     "timestamp": 1797724843.0,
     "datetime_str": "2026-12-20 00:00:43",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "CNN Türk",
+    "title": "BAKIRKÖY 19. AĞIR CEZA MAHKEMESİ",
+    "link": "https://www.cnnturk.com/resmi-ilanlar/bakirkoy-19-agir-ceza-mahkemesi-3509266",
+    "timestamp": 1797724843.0,
+    "datetime_str": "2026-12-20 00:00:43",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "CNN Türk",
+    "title": "BAKIRKÖY 52. ASLİYE CEZA MAHKEMESİ",
+    "link": "https://www.cnnturk.com/resmi-ilanlar/bakirkoy-52-asliye-ceza-mahkemesi-3509267",
+    "timestamp": 1797724843.0,
+    "datetime_str": "2026-12-20 00:00:43",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "CNN Türk",
+    "title": "İSTANBUL ANADOLU SULH HUKUK MAHKEMESİ SATIŞ MEMURLUĞU",
+    "link": "https://www.cnnturk.com/resmi-ilanlar/istanbul-anadolu-sulh-hukuk-mahkemesi-satis-memurlugu-3509268",
+    "timestamp": 1797724843.0,
+    "datetime_str": "2026-12-20 00:00:43",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Diken",
+    "title": "Van'da deprem: AFAD'a göre 5,7 Kandilli'ye göre 5,6 büyüklüğünde",
+    "link": "https://www.diken.com.tr/vanda-deprem-afada-gore-57-kandilliye-gore-56-buyuklugunde/?utm_source=rss&utm_medium=rss&utm_campaign=vanda-deprem-afada-gore-57-kandilliye-gore-56-buyuklugunde",
+    "timestamp": 1797724719.0,
+    "datetime_str": "2026-12-19 23:58:39",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Sözcü Spor",
+    "title": "Borç kavgası kanlı bitti: Amca, yeğenini öldürdü",
+    "link": "https://www.sozcu.com.tr/borc-kavgasi-kanli-bitti-amca-yegenini-oldurdu-p392074",
+    "timestamp": 1797724645.0,
+    "datetime_str": "2026-12-19 23:57:25",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Türkiye Gazetesi",
+    "title": "Türkeş: Cumhurbaşkanlığı için süre sınırı kalksın",
+    "link": "https://www.turkiyegazetesi.com.tr/gundem/ak-partili-turkes-liderler-kolay-yetismiyor-sure-siniri-kaldirilmali-1837053",
+    "timestamp": 1797724308.0,
+    "datetime_str": "2026-12-19 23:51:48",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Karar",
+    "title": "Espressolab'in çoğunluk hissesinin BAE merkezli gruba devri tamamlandı",
+    "link": "https://www.karar.com/ekonomi-haberleri/espressolab-satildi-mi-espressolab-kimin-espressolabin-kac-magazasi-2091402",
+    "timestamp": 1797723840.0,
+    "datetime_str": "2026-12-19 23:44:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Karar",
+    "title": "Dünya sıralamasında Türkiye, İtalya ve Japonya’yı geride bıraktı: Dördüncü sıraya yerleşti",
+    "link": "https://www.karar.com/guncel-haberler/dunya-siralamasinda-turkiye-italya-ve-japonyayi-geride-birakti-dorduncu-2091401",
+    "timestamp": 1797723818.0,
+    "datetime_str": "2026-12-19 23:43:38",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Türkiye Gazetesi",
+    "title": "AK Parti kaynakları net konuştu: Blöf yapmıyoruz",
+    "link": "https://www.turkiyegazetesi.com.tr/gundem/gara-bosaltilmadan-mgkdan-karar-yok-ak-parti-kaynaklari-net-konustu-blof-yapmiyoruz-1837051",
+    "timestamp": 1797723596.0,
+    "datetime_str": "2026-12-19 23:39:56",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Türkiye Gazetesi",
+    "title": "Depolar inceleniyor!",
+    "link": "https://www.turkiyegazetesi.com.tr/ekonomi/depolar-inceleniyor-sorumlular-hesap-verecek-1837047",
+    "timestamp": 1797723392.0,
+    "datetime_str": "2026-12-19 23:36:32",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Türkiye Gazetesi",
+    "title": "Kredili konut satışı artıyor",
+    "link": "https://www.turkiyegazetesi.com.tr/emlak/2025in-tamamini-geride-birakti-kredili-konut-satisi-artiyor-1837045",
+    "timestamp": 1797723351.0,
+    "datetime_str": "2026-12-19 23:35:51",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Türkiye Gazetesi",
+    "title": "Made in Europe inşaat sektörünü etkileyebilir",
+    "link": "https://www.turkiyegazetesi.com.tr/emlak/muzakereler-ertelendi-made-in-europe-insaat-sektorunu-etkileyebilir-1837042",
+    "timestamp": 1797723030.0,
+    "datetime_str": "2026-12-19 23:30:30",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Türkiye Gazetesi",
+    "title": "81 İLE GENELGE GİTTİ!",
+    "link": "https://www.turkiyegazetesi.com.tr/gundem/18-yasin-altina-bicak-satan-yandi-okullardaki-saldirilar-sonrasi-kesici-aletlere-siki-1837028",
+    "timestamp": 1797722803.0,
+    "datetime_str": "2026-12-19 23:26:43",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -101,7 +901,15 @@
     "link": "https://www.cnnturk.com/spor/futbol/okan-buruk-transfer-yapabilmemiz-icin-yer-acmamiz-gerekiyor-3509372",
     "timestamp": 1797722747.0,
     "datetime_str": "2026-12-19 23:25:47",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Karar",
+    "title": "Pazarlama, satış ve işletme ekonomisi mezunları yapay zeka çağında ilk işini bulmakta zorlanıyor",
+    "link": "https://www.karar.com/hayat-haberleri/yapay-zeka-issizlik-yaratir-mi-yapay-zeka-hangi-isleri-alacak-kamu-2091400",
+    "timestamp": 1797722700.0,
+    "datetime_str": "2026-12-19 23:25:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Sözcü Spor",
@@ -109,7 +917,7 @@
     "link": "https://www.sozcu.com.tr/van-daki-5-7-buyuklugundeki-deprem-ani-kamerada-p392071",
     "timestamp": 1797722573.0,
     "datetime_str": "2026-12-19 23:22:53",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -117,23 +925,15 @@
     "link": "https://www.cnnturk.com/dunya/nytden-flas-iddia-sirbistandaki-facianin-arkasinda-rus-istihbarati-mi-var-3509371",
     "timestamp": 1797722570.0,
     "datetime_str": "2026-12-19 23:22:50",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Türkiye Gazetesi",
-    "title": "İnşaatta maliyet duvarı konut arzını tehdit ediyor",
+    "title": "Maliyet duvarı konut arzını tehdit ediyor",
     "link": "https://www.turkiyegazetesi.com.tr/emlak/uretim-desteklenmezse-kira-yuku-daha-da-artacak-insaatta-maliyet-duvari-konut-arzini-1837041",
     "timestamp": 1797722451.0,
     "datetime_str": "2026-12-19 23:20:51",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Milliyet",
-    "title": "Van'ın Muradiye ilçesinde 5,7'lik deprem! Siyasilerden peş peşe Van depremi mesajı",
-    "link": "https://www.milliyet.com.tr/gundem/vanin-muradiye-ilcesinde-5-7lik-deprem-siyasilerden-pes-pese-van-depremi-mesaji-7725252",
-    "timestamp": 1797722431.0,
-    "datetime_str": "2026-12-19 23:20:31",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Türkiye Gazetesi",
@@ -141,7 +941,7 @@
     "link": "https://www.turkiyegazetesi.com.tr/teknoloji/oltalama-saldirilari-artti-sosyal-medyada-yas-tuzagi-1837035",
     "timestamp": 1797722122.0,
     "datetime_str": "2026-12-19 23:15:22",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Türkiye Gazetesi",
@@ -149,23 +949,15 @@
     "link": "https://www.turkiyegazetesi.com.tr/teknoloji/asustan-1-cm-inceliginde-bilgisayar-1837038",
     "timestamp": 1797722119.0,
     "datetime_str": "2026-12-19 23:15:19",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Habertürk",
-    "title": "Van Muradiye'de 5.7 büyüklüğünde deprem",
-    "link": "https://www.haberturk.com/gundem/son-dakika-van-da-57-buyuklugunde-deprem-3936351",
-    "timestamp": 1797721927.0,
-    "datetime_str": "2026-12-19 23:12:07",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Türkiye Gazetesi",
-    "title": "Irak’ta dengeler değişiyor!",
+    "title": "IRAK'TA YÜZYILIN DÖNÜŞÜMÜ",
     "link": "https://www.turkiyegazetesi.com.tr/dunya/irakta-dengeler-degisiyor-egemen-devlet-olma-yolunda-tarihi-adimlar-atiliyor-1837054",
     "timestamp": 1797721870.0,
     "datetime_str": "2026-12-19 23:11:10",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Sabah",
@@ -173,7 +965,7 @@
     "link": "https://www.sabah.com.tr/yasam/vanda-57-buyuklugundeki-deprem-ani-kamerada-7725721",
     "timestamp": 1797721791.0,
     "datetime_str": "2026-12-19 23:09:51",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Türkiye Gazetesi",
@@ -181,7 +973,7 @@
     "link": "https://www.turkiyegazetesi.com.tr/gundem/casusluk-davasinda-kritik-viraja-girildi-saniklar-arasinda-imamoglu-da-var-1837050",
     "timestamp": 1797721763.0,
     "datetime_str": "2026-12-19 23:09:23",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "OdaTV",
@@ -189,31 +981,7 @@
     "link": "https://www.odatv.com/guncel/seccade-yakan-kadina-egitim-sarti-120176100",
     "timestamp": 1797721711.0,
     "datetime_str": "2026-12-19 23:08:31",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Milliyet",
-    "title": "Van'ın Muradiye ilçesinde 5.7 büyüklüğünde deprem! AFAD ve İçişleri Bakanı Çiftçi'den açıklama",
-    "link": "https://www.milliyet.com.tr/gundem/live-son-dakika-afad-duyurdu-vanda-5-7-buyuklugunde-deprem-7725205",
-    "timestamp": 1797721671.0,
-    "datetime_str": "2026-12-19 23:07:51",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Sözcü Spor",
-    "title": "Son dakika...Muğla ve Van'da art arda depremler",
-    "link": "https://www.sozcu.com.tr/son-dakika-mugla-da-4-0-buyuklugunde-deprem-p392064",
-    "timestamp": 1797721614.0,
-    "datetime_str": "2026-12-19 23:06:54",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Karar",
-    "title": "2027'den itibaren geçerli olacak: İnternet ve hat tarifelerinde çift zam devri",
-    "link": "https://www.karar.com/teknoloji-haberleri/turk-telekom-ne-zaman-zam-yapacak-yilda-iki-artis-hangi-ayda-2091399",
-    "timestamp": 1797721594.0,
-    "datetime_str": "2026-12-19 23:06:34",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Milliyet",
@@ -221,7 +989,15 @@
     "link": "https://www.milliyet.com.tr/gundem/vandaki-5-7-buyuklugundeki-deprem-ani-guvenlik-kamrasinda-7725237",
     "timestamp": 1797721565.0,
     "datetime_str": "2026-12-19 23:06:05",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Karar",
+    "title": "2027'den itibaren geçerli olacak: İnternet ve hat tarifelerinde çift zam devri",
+    "link": "https://www.karar.com/teknoloji-haberleri/turk-telekom-ne-zaman-zam-yapacak-yilda-iki-artis-hangi-ayda-2091399",
+    "timestamp": 1797721560.0,
+    "datetime_str": "2026-12-19 23:06:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Türkiye Gazetesi",
@@ -229,7 +1005,7 @@
     "link": "https://www.turkiyegazetesi.com.tr/teknoloji/yapay-zeka-ile-insana-ulasmak-zorlasti-alo-hatta-misin-1837029",
     "timestamp": 1797721531.0,
     "datetime_str": "2026-12-19 23:05:31",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -237,7 +1013,7 @@
     "link": "https://www.karar.com/karar-biyografi/ufuk-karci-kimdir-neden-oldu-ahmet-davutoglunun-danismani-ufuk-karci-2091398",
     "timestamp": 1797721448.0,
     "datetime_str": "2026-12-19 23:04:08",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Türkiye Gazetesi",
@@ -245,7 +1021,7 @@
     "link": "https://www.turkiyegazetesi.com.tr/gundem/belediyeler-borc-bataginda-vergi-yuzsuzleri-listesine-girdiler-1837049",
     "timestamp": 1797721400.0,
     "datetime_str": "2026-12-19 23:03:20",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Milliyet",
@@ -253,7 +1029,7 @@
     "link": "https://www.milliyet.com.tr/dunya/son-dakika-netanyahu-eisenkota-savas-acti-israilde-yollar-kapatildi-otoyolda-ates-yakildi-7725181",
     "timestamp": 1797721272.0,
     "datetime_str": "2026-12-19 23:01:12",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Türkiye Gazetesi",
@@ -261,71 +1037,7 @@
     "link": "https://www.turkiyegazetesi.com.tr/teknoloji/googledan-istifa-eden-deepmind-yoneticisi-nanda-yapay-zeka-cernobili-yasanabilir-1837027",
     "timestamp": 1797721250.0,
     "datetime_str": "2026-12-19 23:00:50",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "NTV",
-    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 20 Aralık 2026",
-    "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-20-aralik-2026-1756342",
-    "timestamp": 1797721200.0,
-    "datetime_str": "2026-12-19 23:00:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Türkiye Gazetesi",
-    "title": "O zaten zor şartların, yalnızlık dolu çileli günlerin adamıydı...",
-    "link": "https://www.turkiyegazetesi.com.tr/kose-yazilari/ragip-karadayi/o-zaten-zor-sartlarin-yalnizlik-dolu-cileli-gunlerin-adamiydi-1837020",
-    "timestamp": 1797721200.0,
-    "datetime_str": "2026-12-19 23:00:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Türkiye Gazetesi",
-    "title": "Fakirlik mahrumiyet midir?",
-    "link": "https://www.turkiyegazetesi.com.tr/kose-yazilari/yetenekli-kalemler/fakirlik-mahrumiyet-midir-1837021",
-    "timestamp": 1797721200.0,
-    "datetime_str": "2026-12-19 23:00:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Türkiye Gazetesi",
-    "title": "O yıllardan kalan mahcubiyet",
-    "link": "https://www.turkiyegazetesi.com.tr/kose-yazilari/unal-bolat/o-yillardan-kalan-mahcubiyet-1837022",
-    "timestamp": 1797721200.0,
-    "datetime_str": "2026-12-19 23:00:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Türkiye Gazetesi",
-    "title": "Dört mezhepten birine uymayan şey câiz değil",
-    "link": "https://www.turkiyegazetesi.com.tr/kose-yazilari/vehbi-tulek/dort-mezhepten-birine-uymayan-sey-caiz-degil-1837023",
-    "timestamp": 1797721200.0,
-    "datetime_str": "2026-12-19 23:00:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Türkiye Gazetesi",
-    "title": "\"Şeytanı kovmak için gidiyor\"",
-    "link": "https://www.turkiyegazetesi.com.tr/kose-yazilari/abdullatif-uyan/seytani-kovmak-icin-gidiyor-1837024",
-    "timestamp": 1797721200.0,
-    "datetime_str": "2026-12-19 23:00:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Türkiye Gazetesi",
-    "title": "Allahü teâlâ için darılmak",
-    "link": "https://www.turkiyegazetesi.com.tr/kose-yazilari/osman-unlu/allahu-teala-icin-darilmak-1837025",
-    "timestamp": 1797721200.0,
-    "datetime_str": "2026-12-19 23:00:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Türkiye Gazetesi",
-    "title": "Bir ömre yetecek nasihatler...",
-    "link": "https://www.turkiyegazetesi.com.tr/kose-yazilari/salim-koklu/bir-omre-yetecek-nasihatler-1837026",
-    "timestamp": 1797721200.0,
-    "datetime_str": "2026-12-19 23:00:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Türkiye Gazetesi",
@@ -333,7 +1045,7 @@
     "link": "https://www.turkiyegazetesi.com.tr/spor/trabzonsporun-batista-mendy-plani-ortaya-cikti-1837046",
     "timestamp": 1797721200.0,
     "datetime_str": "2026-12-19 23:00:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Türkiye Gazetesi",
@@ -341,7 +1053,47 @@
     "link": "https://www.turkiyegazetesi.com.tr/spor/aziz-yildirimdan-hakan-safi-tepkisi-protokolu-terk-etti-1837043",
     "timestamp": 1797721200.0,
     "datetime_str": "2026-12-19 23:00:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Türkiye Gazetesi",
+    "title": "O zaten zor şartların, yalnızlık dolu çileli günlerin adamıydı...",
+    "link": "https://www.turkiyegazetesi.com.tr/kose-yazilari/ragip-karadayi/o-zaten-zor-sartlarin-yalnizlik-dolu-cileli-gunlerin-adamiydi-1837020",
+    "timestamp": 1797721200.0,
+    "datetime_str": "2026-12-19 23:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Türkiye Gazetesi",
+    "title": "Fakirlik mahrumiyet midir?",
+    "link": "https://www.turkiyegazetesi.com.tr/kose-yazilari/yetenekli-kalemler/fakirlik-mahrumiyet-midir-1837021",
+    "timestamp": 1797721200.0,
+    "datetime_str": "2026-12-19 23:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Türkiye Gazetesi",
+    "title": "O yıllardan kalan mahcubiyet",
+    "link": "https://www.turkiyegazetesi.com.tr/kose-yazilari/unal-bolat/o-yillardan-kalan-mahcubiyet-1837022",
+    "timestamp": 1797721200.0,
+    "datetime_str": "2026-12-19 23:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Türkiye Gazetesi",
+    "title": "Dört mezhepten birine uymayan şey câiz değil",
+    "link": "https://www.turkiyegazetesi.com.tr/kose-yazilari/vehbi-tulek/dort-mezhepten-birine-uymayan-sey-caiz-degil-1837023",
+    "timestamp": 1797721200.0,
+    "datetime_str": "2026-12-19 23:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Türkiye Gazetesi",
+    "title": "\"Şeytanı kovmak için gidiyor\"",
+    "link": "https://www.turkiyegazetesi.com.tr/kose-yazilari/abdullatif-uyan/seytani-kovmak-icin-gidiyor-1837024",
+    "timestamp": 1797721200.0,
+    "datetime_str": "2026-12-19 23:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Türkiye Gazetesi",
@@ -349,7 +1101,7 @@
     "link": "https://www.turkiyegazetesi.com.tr/spor/serdal-adali-hakem-hatalari-olmasa-zirvedeydik-1837037",
     "timestamp": 1797721200.0,
     "datetime_str": "2026-12-19 23:00:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Türkiye Gazetesi",
@@ -357,7 +1109,23 @@
     "link": "https://www.turkiyegazetesi.com.tr/kose-yazilari/yucel-koc/findikla-verilen-fistik-gibi-mesaj-1837015",
     "timestamp": 1797721200.0,
     "datetime_str": "2026-12-19 23:00:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Türkiye Gazetesi",
+    "title": "Allahü teâlâ için darılmak",
+    "link": "https://www.turkiyegazetesi.com.tr/kose-yazilari/osman-unlu/allahu-teala-icin-darilmak-1837025",
+    "timestamp": 1797721200.0,
+    "datetime_str": "2026-12-19 23:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Türkiye Gazetesi",
+    "title": "Bir ömre yetecek nasihatler...",
+    "link": "https://www.turkiyegazetesi.com.tr/kose-yazilari/salim-koklu/bir-omre-yetecek-nasihatler-1837026",
+    "timestamp": 1797721200.0,
+    "datetime_str": "2026-12-19 23:00:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Türkiye Gazetesi",
@@ -365,7 +1133,7 @@
     "link": "https://www.turkiyegazetesi.com.tr/kose-yazilari/omer-faruk-bingol/borsa-da-asgariye-bakiyor-1837012",
     "timestamp": 1797721200.0,
     "datetime_str": "2026-12-19 23:00:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -373,7 +1141,7 @@
     "link": "https://www.aksam.com.tr/guncel/vanda-korkutan-deprem-avizeler-sallandi-vatandaslar-sokaklara-cikti/haber-1723901",
     "timestamp": 1797721080.0,
     "datetime_str": "2026-12-19 22:58:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Habertürk",
@@ -381,7 +1149,7 @@
     "link": "https://www.haberturk.com/bilgi/foto/van-son-dakika-depremi-afad-ve-kandili-verilerine-gore-en-son-deprem-kac-buyuklugunde-ve-nerede-3936352",
     "timestamp": 1797721045.0,
     "datetime_str": "2026-12-19 22:57:25",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -389,7 +1157,7 @@
     "link": "https://www.cnnturk.com/video/turkiye/ekran-basinda-yalnizlik-kalbi-vuruyor-3509370",
     "timestamp": 1797720956.0,
     "datetime_str": "2026-12-19 22:55:56",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Habertürk",
@@ -397,7 +1165,7 @@
     "link": "https://www.haberturk.com/bilgi/foto/aol-sinavi-ne-zaman-saat-kacta-meb-aol-1-donem-sinav-tarihi-saati-ve-oturum-bilgisi-3936354",
     "timestamp": 1797720944.0,
     "datetime_str": "2026-12-19 22:55:44",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -405,7 +1173,7 @@
     "link": "https://www.karar.com/guncel-haberler/yillarca-tarladan-sokup-attilar-meger-cok-pahaliymis-samsunda-bakanlik-2091397",
     "timestamp": 1797720843.0,
     "datetime_str": "2026-12-19 22:54:03",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Habertürk",
@@ -413,7 +1181,7 @@
     "link": "https://www.haberturk.com/bilgi/foto/masterchef-eleme-adayi-kim-oldu-19-aralik-masterchef-dokunulmazlik-oyununu-kim-hangi-takim-kazandi-3936341",
     "timestamp": 1797720762.0,
     "datetime_str": "2026-12-19 22:52:42",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Habertürk",
@@ -421,15 +1189,15 @@
     "link": "https://www.haberturk.com/bilgi/foto/genclik-ve-spor-bakanligi-personel-alimi-basvuru-ekrani-2026-kpss-siz-genclik-ve-spor-bakanligi-personel-alimi-basvuru-sonuclari-ne-zaman-aciklanacak-3936284",
     "timestamp": 1797720735.0,
     "datetime_str": "2026-12-19 22:52:15",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
-    "title": "Yeni diye alınan dairelerden çıkanlar pes dedirtti: Peteği duvara sabitleyip hat varmış gibi göstermişler",
+    "title": "Yeni diye alınan dairelerden çıkanlar pes dedirtti: Peteği duvara sabitleyip hat varmış gibi gösterdiler",
     "link": "https://www.karar.com/guncel-haberler/muteahhit-sorumlulugu-kac-yil-surer-insaat-hatasi-tazminat-davasi-nasil-2091396",
     "timestamp": 1797720420.0,
     "datetime_str": "2026-12-19 22:47:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -437,7 +1205,7 @@
     "link": "https://www.aksam.com.tr/spor/juventustan-roma-deplasmaninda-3-gollu-3-puan/haber-1723900",
     "timestamp": 1797720360.0,
     "datetime_str": "2026-12-19 22:46:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Milliyet",
@@ -445,7 +1213,7 @@
     "link": "https://www.milliyet.com.tr/gundem/vanda-meydana-gelen-deprem-ne-anlama-geliyor-prof-dr-sener-usumezsoy-cnn-turkte-degerlendirdi-7725227",
     "timestamp": 1797720221.0,
     "datetime_str": "2026-12-19 22:43:41",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -453,7 +1221,7 @@
     "link": "https://www.karar.com/sehir-haberleri/kacak-kazi-faciayla-sonuclandi-uzerine-hilti-dusen-67-yasindaki-adam-2091395",
     "timestamp": 1797719940.0,
     "datetime_str": "2026-12-19 22:39:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -461,7 +1229,7 @@
     "link": "https://www.aksam.com.tr/spor/barcelona-ligde-tam-gaz-devam-ediyor-raphinhadan-duble/haber-1723899",
     "timestamp": 1797719700.0,
     "datetime_str": "2026-12-19 22:35:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -469,7 +1237,7 @@
     "link": "https://www.karar.com/guncel-haberler/izmirin-kalabaligindan-ve-gala-fiyatlarindan-kacanlara-rezervasyonsuz-2091394",
     "timestamp": 1797719674.0,
     "datetime_str": "2026-12-19 22:34:34",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -477,7 +1245,7 @@
     "link": "https://www.cnnturk.com/video/teknoloji/cocuklarda-telefon-yasagi-zorbaligi-azaltti-sosyallesme-artti-3509368",
     "timestamp": 1797719632.0,
     "datetime_str": "2026-12-19 22:33:52",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Hürriyet",
@@ -485,7 +1253,7 @@
     "link": "https://www.hurriyet.com.tr/gundem/prof-dr-usumezsoydan-van-depremi-uyarisi-fayin-onunde-ve-arkasinda-daha-buyuk-kirilmalar-yapabilir-43420371",
     "timestamp": 1797719580.0,
     "datetime_str": "2026-12-19 22:33:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -493,7 +1261,7 @@
     "link": "https://www.cnnturk.com/spor/futbol/ugur-ucar-galatasarayda-cok-kaliteli-oyuncular-var-3509369",
     "timestamp": 1797719557.0,
     "datetime_str": "2026-12-19 22:32:37",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Sözcü Spor",
@@ -501,7 +1269,7 @@
     "link": "https://www.sozcu.com.tr/nihat-kahveci-galatasarayli-futbolcuya-seslendi-kredin-artik-sifir-p392070",
     "timestamp": 1797719376.0,
     "datetime_str": "2026-12-19 22:29:36",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -509,7 +1277,7 @@
     "link": "https://www.aksam.com.tr/spor/leeds-uniteddan-evinde-3-gollu-zafer/haber-1723898",
     "timestamp": 1797719100.0,
     "datetime_str": "2026-12-19 22:25:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -517,7 +1285,7 @@
     "link": "https://www.aksam.com.tr/guncel/vanda-57-buyuklugunde-deprem-gecmis-olsun-mesajlari-art-arda-geldi/haber-1723897",
     "timestamp": 1797718980.0,
     "datetime_str": "2026-12-19 22:23:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -525,7 +1293,7 @@
     "link": "https://www.aksam.com.tr/spor/114-dakikada-bir-gol-kaciriyor/haber-1723896",
     "timestamp": 1797718980.0,
     "datetime_str": "2026-12-19 22:23:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Yeni Şafak",
@@ -533,7 +1301,7 @@
     "link": "https://www.yenisafak.com/video/gundem/vanda-57lik-deprem-sonrasi-vatandaslar-kendini-disari-atti-o-anlar-kamerada-4884277",
     "timestamp": 1797718943.0,
     "datetime_str": "2026-12-19 22:22:23",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -541,7 +1309,7 @@
     "link": "https://www.aksam.com.tr/spor/11-kisi-bir-talisca-etmedi/haber-1723895",
     "timestamp": 1797718740.0,
     "datetime_str": "2026-12-19 22:19:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -549,7 +1317,7 @@
     "link": "https://www.aksam.com.tr/yazarlar/2026ya-tek-puanla-veda/haber-1723894",
     "timestamp": 1797718500.0,
     "datetime_str": "2026-12-19 22:15:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -557,7 +1325,7 @@
     "link": "https://www.aksam.com.tr/guncel/yeni-nesil-metropol-meslekleri/haber-1723893",
     "timestamp": 1797718500.0,
     "datetime_str": "2026-12-19 22:15:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -565,7 +1333,7 @@
     "link": "https://www.aydinlik.com.tr/haber/diyarbakir-dicle-film-festivalinde-6-yonetmene-odul-604401",
     "timestamp": 1797718500.0,
     "datetime_str": "2026-12-19 22:15:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -573,7 +1341,7 @@
     "link": "https://www.aksam.com.tr/spor/aslana-ugursuzluk-coktu/haber-1723892",
     "timestamp": 1797718440.0,
     "datetime_str": "2026-12-19 22:14:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -581,7 +1349,7 @@
     "link": "https://www.cnnturk.com/turkiye/bahceliden-ebru-yasarin-annesi-icin-bassagligi-mesaji-3509367",
     "timestamp": 1797718346.0,
     "datetime_str": "2026-12-19 22:12:26",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "NTV",
@@ -589,7 +1357,7 @@
     "link": "https://www.ntv.com.tr/turkiye/son-dakika-vanda-deprem-mi-oldu-az-once-deprem-vanda-nerede-oldu-van-deprem-kandilli-ve-afad-son-depremler-listesi-20-aralik-2026-1756346",
     "timestamp": 1797718200.0,
     "datetime_str": "2026-12-19 22:10:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -597,7 +1365,7 @@
     "link": "https://www.aksam.com.tr/spor/zhegrovanin-fiyati-dustu/haber-1723891",
     "timestamp": 1797718200.0,
     "datetime_str": "2026-12-19 22:10:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Hürriyet Spor",
@@ -605,7 +1373,7 @@
     "link": "https://www.hurriyet.com.tr/sporarena/barcelona-3-0-real-sociedad-ispanya-laliga-raphinha-43420357",
     "timestamp": 1797718140.0,
     "datetime_str": "2026-12-19 22:09:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -613,7 +1381,15 @@
     "link": "https://www.cnnturk.com/spor/futbol/lucas-torreira-beraberlik-bu-kulupte-kaybetmek-gibi-3509366",
     "timestamp": 1797718084.0,
     "datetime_str": "2026-12-19 22:08:04",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "Van'da 5,7 büyüklüğünde deprem",
+    "link": "https://www.evrensel.net/haber/6014730/van-da-5-7-buyuklugunde-deprem?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797718080.0,
+    "datetime_str": "2026-12-19 22:08:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -621,7 +1397,7 @@
     "link": "https://www.aksam.com.tr/spor/hakem-hatalari-olmasa-liderdik/haber-1723890",
     "timestamp": 1797718080.0,
     "datetime_str": "2026-12-19 22:08:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -629,7 +1405,7 @@
     "link": "https://www.cnnturk.com/magazin/duygu-sarisin-ve-prof-dr-mete-atature-evlilik-yolunda-ilk-adimi-atti-3509364",
     "timestamp": 1797718021.0,
     "datetime_str": "2026-12-19 22:07:01",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -637,7 +1413,7 @@
     "link": "https://www.aksam.com.tr/spor/kartal-seri-pesinde/haber-1723889",
     "timestamp": 1797717960.0,
     "datetime_str": "2026-12-19 22:06:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Habertürk",
@@ -645,7 +1421,7 @@
     "link": "https://www.haberturk.com/spor/barcelona-real-sociedad-mac-sonucu-iste-barcelona-real-sociedad-maci-ozeti-ve-golleri-ispanya-laliga-3936353",
     "timestamp": 1797717889.0,
     "datetime_str": "2026-12-19 22:04:49",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -653,7 +1429,7 @@
     "link": "https://www.aksam.com.tr/spor/milan-ve-como-puanlari-paylasti/haber-1723888",
     "timestamp": 1797717720.0,
     "datetime_str": "2026-12-19 22:02:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -661,15 +1437,7 @@
     "link": "https://www.aydinlik.com.tr/haber/israilde-netanyahu-destekcilerinin-protestolari-surdu-604400",
     "timestamp": 1797717703.0,
     "datetime_str": "2026-12-19 22:01:43",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Milliyet",
-    "title": "Son dakika... Van'daki 5.7'lik depremle ilgili Bakan Çiftçi'den ilk açıklama",
-    "link": "https://www.milliyet.com.tr/gundem/son-dakika-vandaki-5-7lik-depremle-ilgili-bakan-ciftciden-ilk-aciklama-7725219",
-    "timestamp": 1797717697.0,
-    "datetime_str": "2026-12-19 22:01:37",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Cumhuriyet",
@@ -677,7 +1445,7 @@
     "link": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-van-da-5-7-buyuklugunde-deprem-2566482",
     "timestamp": 1797717540.0,
     "datetime_str": "2026-12-19 21:59:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Sözcü Spor",
@@ -685,7 +1453,7 @@
     "link": "https://www.sozcu.com.tr/davutoglu-nun-danismani-ufuk-karci-hayatini-kaybetti-p392068",
     "timestamp": 1797717427.0,
     "datetime_str": "2026-12-19 21:57:07",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -693,7 +1461,7 @@
     "link": "https://www.aksam.com.tr/spor/ugurcan-cakir-2-0i-3-0i-bulacak-firsatlar-geldi/haber-1723887",
     "timestamp": 1797717240.0,
     "datetime_str": "2026-12-19 21:54:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -701,7 +1469,7 @@
     "link": "https://www.aksam.com.tr/guncel/cevre-illerden-de-hissedildi-vanda-korkutan-deprem/haber-1723886",
     "timestamp": 1797717120.0,
     "datetime_str": "2026-12-19 21:52:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Yeni Şafak",
@@ -709,7 +1477,7 @@
     "link": "https://www.yenisafak.com/gundem/golcukte-buz-tutan-golun-uzerinde-yuruduler-4884266",
     "timestamp": 1797717100.0,
     "datetime_str": "2026-12-19 21:51:40",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -717,7 +1485,7 @@
     "link": "https://www.karar.com/guncel-haberler/15-ayda-20-ton-ekmegi-sokaktan-topladi-ekmek-ambari-4-ilde-hayvanlara-2091393",
     "timestamp": 1797717065.0,
     "datetime_str": "2026-12-19 21:51:05",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "OdaTV",
@@ -725,7 +1493,7 @@
     "link": "https://www.odatv.com/guncel/van-muradiyede-57-buyuklugunde-deprem-afad-kandilli-aciklamasi-muradiye-depremi-sonrasi-son-durum-120176099",
     "timestamp": 1797717053.0,
     "datetime_str": "2026-12-19 21:50:53",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Cumhuriyet",
@@ -733,15 +1501,23 @@
     "link": "https://www.cumhuriyet.com.tr/turkiye/antalya-da-15-yasindaki-cocugun-kullandigi-otomobil-takla-atti-1-cocuk-oldu-3-cocuk-yarali-2566481",
     "timestamp": 1797717000.0,
     "datetime_str": "2026-12-19 21:50:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
-    "source": "Habertürk",
-    "title": "Netanyahu’nun çağrısıyla sokağa döküldüler",
-    "link": "https://www.haberturk.com/dunya/netanyahunun-cagrisiyla-sokaga-dokulduler-3936349",
-    "timestamp": 1797716972.0,
-    "datetime_str": "2026-12-19 21:49:32",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "source": "Evrensel",
+    "title": "Kayyım iadeleri Diyarbakır sokaklarında ne ifade ediyor?: Bu adımlar lütuf değil, irade gasbı bitmeli",
+    "link": "https://www.evrensel.net/haber/6014726/kayyim-iadeleri-diyarbakir-sokaklarinda-ne-ifade-ediyor-bu-adimlar-lutuf-degil-irade-gasbi-bitmeli?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797717000.0,
+    "datetime_str": "2026-12-19 21:50:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "İşsizlik, göç ve kültürel yıkım: Kayyım politikaları Dersim’de yaşamı boğuyor",
+    "link": "https://www.evrensel.net/haber/6014728/issizlik-goc-ve-kulturel-yikim-kayyim-politikalari-dersim-de-yasami-boguyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797717000.0,
+    "datetime_str": "2026-12-19 21:50:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Yeni Şafak",
@@ -749,7 +1525,7 @@
     "link": "https://www.yenisafak.com/video/dunya/tel-avivde-ortalik-karisti-netanyahu-destekcileri-yolari-kapatti-polis-ben-gviri-yere-serdi-4884263",
     "timestamp": 1797716914.0,
     "datetime_str": "2026-12-19 21:48:34",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "OdaTV",
@@ -757,7 +1533,7 @@
     "link": "https://www.odatv.com/guncel/ahmet-davutoglunun-danismani-ufuk-karci-hayatini-kaybetti-ufuk-karci-kimdir-120176098",
     "timestamp": 1797716872.0,
     "datetime_str": "2026-12-19 21:47:52",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Türkiye Gazetesi",
@@ -765,7 +1541,7 @@
     "link": "https://www.turkiyegazetesi.com.tr/gundem/vanda-57-buyuklugunde-deprem-afad-acikladi-1837048",
     "timestamp": 1797716834.0,
     "datetime_str": "2026-12-19 21:47:14",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -773,7 +1549,7 @@
     "link": "https://www.karar.com/guncel-haberler/vanda-57-buyuklugunde-deprem-2091392",
     "timestamp": 1797716820.0,
     "datetime_str": "2026-12-19 21:47:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Habertürk",
@@ -781,7 +1557,7 @@
     "link": "https://www.haberturk.com/spor/roma-0-juventus-3-mac-sonucu-italya-serie-a-3936350",
     "timestamp": 1797716795.0,
     "datetime_str": "2026-12-19 21:46:35",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Hürriyet",
@@ -789,15 +1565,7 @@
     "link": "https://www.hurriyet.com.tr/gundem/live-son-dakika-vanda-5-7-buyuklugunde-deprem-43420351",
     "timestamp": 1797716760.0,
     "datetime_str": "2026-12-19 21:46:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "Jeoekonomik fragmantasyon: Türkiye’nin Meksikalaştırılması",
-    "link": "https://www.yenisafak.com/yazarlar/yusuf-dinc/jeoekonomik-fragmantasyon-turkiyenin-meksikalastirilmasi-4884261",
-    "timestamp": 1797716748.0,
-    "datetime_str": "2026-12-19 21:45:48",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Yeni Şafak",
@@ -805,7 +1573,7 @@
     "link": "https://www.yenisafak.com/gundem/vanda-57-buyuklugunde-deprem-4884260",
     "timestamp": 1797716704.0,
     "datetime_str": "2026-12-19 21:45:04",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -813,7 +1581,7 @@
     "link": "https://www.aydinlik.com.tr/haber/vanda-57-buyuklugunde-deprem-604399",
     "timestamp": 1797716677.0,
     "datetime_str": "2026-12-19 21:44:37",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -821,7 +1589,7 @@
     "link": "https://www.karar.com/teknoloji-haberleri/telefonun-izlendigi-nasil-anlasilir-siber-saldiri-belirtileri-neler-2091391",
     "timestamp": 1797716580.0,
     "datetime_str": "2026-12-19 21:43:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Yeni Şafak",
@@ -829,7 +1597,7 @@
     "link": "https://www.yenisafak.com/dunya/bae-devlet-baskani-bin-zayid-ile-israil-basbakani-eisenkot-iliskileri-gelistirmek-icin-gorustu-4884257",
     "timestamp": 1797716477.0,
     "datetime_str": "2026-12-19 21:41:17",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -837,7 +1605,23 @@
     "link": "https://www.karar.com/guncel-haberler/milyonlarca-liralik-konutlarin-arasinda-tarim-yapiyor-100-milyonluk-2091390",
     "timestamp": 1797716407.0,
     "datetime_str": "2026-12-19 21:40:07",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "Patronlar örgütlüyse biz neden örgütlenmeyelim?",
+    "link": "https://www.evrensel.net/haber/6014705/patronlar-orgutluyse-biz-neden-orgutlenmeyelim?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797716400.0,
+    "datetime_str": "2026-12-19 21:40:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "Depoda paslanan füze, hangarda bekleyen uçak, bütçede büyüyen delik",
+    "link": "https://www.evrensel.net/haber/6014718/depoda-paslanan-fuze-hangarda-bekleyen-ucak-butcede-buyuyen-delik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797716400.0,
+    "datetime_str": "2026-12-19 21:40:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -845,7 +1629,7 @@
     "link": "https://www.cnnturk.com/ekonomi/cilgin-sayisal-loto-sonuclari-19-aralik-2026-cilgin-sayisal-loto-sonuclari-aciklandi-mi-saat-kacta-aciklanir-340-7-milyon-tl-buyuk-3509325",
     "timestamp": 1797716367.0,
     "datetime_str": "2026-12-19 21:39:27",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -853,7 +1637,7 @@
     "link": "https://www.karar.com/dunya-haberleri/israilde-netanyahu-destekcileri-sokaklara-dokuldu-meclis-baskani-4-saat-2091389",
     "timestamp": 1797716229.0,
     "datetime_str": "2026-12-19 21:37:09",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Sözcü Spor",
@@ -861,7 +1645,7 @@
     "link": "https://www.sozcu.com.tr/kirmizi-bultenle-araniyordu-camgoz-turkiye-ye-getirildi-p392065",
     "timestamp": 1797716210.0,
     "datetime_str": "2026-12-19 21:36:50",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Yeni Şafak",
@@ -869,7 +1653,7 @@
     "link": "https://www.yenisafak.com/gundem/15-yasindaki-cocugun-kullandigi-otomobil-can-aldi-4884253",
     "timestamp": 1797716109.0,
     "datetime_str": "2026-12-19 21:35:09",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Sözcü Spor",
@@ -877,7 +1661,7 @@
     "link": "https://www.sozcu.com.tr/mac-biter-bitmez-gece-yarisi-calismalar-basladi-rams-park-ta-cimler-sokuluyor-p392067",
     "timestamp": 1797716080.0,
     "datetime_str": "2026-12-19 21:34:40",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Türkiye Gazetesi",
@@ -885,7 +1669,7 @@
     "link": "https://www.turkiyegazetesi.com.tr/gundem/iki-kirmizi-bultenle-araniyordu-lider-camgoz-turkiyeye-getirildi-1837044",
     "timestamp": 1797716069.0,
     "datetime_str": "2026-12-19 21:34:29",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Hürriyet",
@@ -893,7 +1677,7 @@
     "link": "https://www.hurriyet.com.tr/gundem/abd-istihbarati-sirbistandaki-patlamadan-rusya-sorumlu-43420348",
     "timestamp": 1797716040.0,
     "datetime_str": "2026-12-19 21:34:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Cumhuriyet",
@@ -901,7 +1685,7 @@
     "link": "https://www.cumhuriyet.com.tr/turkiye/izmir-de-beton-mikseri-yayaya-carpti-21-yasindaki-eylem-hayatini-kaybetti-2566480",
     "timestamp": 1797716040.0,
     "datetime_str": "2026-12-19 21:34:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Habertürk",
@@ -909,7 +1693,7 @@
     "link": "https://www.haberturk.com/gundem/son-dakika-lider-camgoz-turkiye-ye-getiriliyor-3936201",
     "timestamp": 1797715929.0,
     "datetime_str": "2026-12-19 21:32:09",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Yeni Şafak",
@@ -917,7 +1701,15 @@
     "link": "https://www.yenisafak.com/gundem/silahli-saldiriya-ugradi-yarali-halde-kilometrelerce-arac-kullandiktan-sonra-bayildi-4884251",
     "timestamp": 1797715895.0,
     "datetime_str": "2026-12-19 21:31:35",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "Doç. Dr. Ece Vitrinel: \"Gözetim ve rekabet sarmalı üretimi vasatta buluşturdu\"",
+    "link": "https://www.evrensel.net/haber/6014711/doc-dr-ece-vitrinel-gozetim-ve-rekabet-sarmali-uretimi-vasatta-bulusturdu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797715800.0,
+    "datetime_str": "2026-12-19 21:30:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -925,7 +1717,7 @@
     "link": "https://www.aydinlik.com.tr/haber/nadir-eserler-konferansi-istanbulda-duzenlendi-604398",
     "timestamp": 1797715800.0,
     "datetime_str": "2026-12-19 21:30:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -933,7 +1725,7 @@
     "link": "https://www.cnnturk.com/saglik/tatli-istegini-azaltmaya-yardimci-5-beslenme-aliskanligi-3509352",
     "timestamp": 1797715790.0,
     "datetime_str": "2026-12-19 21:29:50",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Cumhuriyet",
@@ -941,7 +1733,7 @@
     "link": "https://www.cumhuriyet.com.tr/tv-rehberi/masterchef-te-eleme-potasina-giren-son-isim-belli-oldu-19-aralik-2026-masterchef-te-dokunulmazlik-oyununu-hangi-takim-kazandi-2566479",
     "timestamp": 1797715740.0,
     "datetime_str": "2026-12-19 21:29:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "OdaTV",
@@ -949,7 +1741,15 @@
     "link": "https://www.odatv.com/guncel/ege-ve-akdenizde-pes-pese-deprem-120176097",
     "timestamp": 1797715682.0,
     "datetime_str": "2026-12-19 21:28:02",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "Kartal’da ‘Türkiye nereye gidiyor?’ paneli: “Kâr merkezileşiyor, risk halka yükleniyor”",
+    "link": "https://www.evrensel.net/haber/6014727/kartal-da-turkiye-nereye-gidiyor-paneli-kr-merkezilesiyor-risk-halka-yukleniyor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797715680.0,
+    "datetime_str": "2026-12-19 21:28:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Yeni Şafak",
@@ -957,7 +1757,23 @@
     "link": "https://www.yenisafak.com/gundem/kontrolden-cikan-otomobil-takla-atti-uc-yarali-4884249",
     "timestamp": 1797715667.0,
     "datetime_str": "2026-12-19 21:27:47",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "Ankara'da hastaneden sanayiye, belediyeden siteye aynı geçim derdi: Artık yaşamak için değil, ay sonunu getirmek için çalışıyoruz",
+    "link": "https://www.evrensel.net/haber/6014707/ankara-da-hastaneden-sanayiye-belediyeden-siteye-ayni-gecim-derdi-artik-yasamak-icin-degil-ay-sonunu-getirmek-icin-calisiyoruz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797715500.0,
+    "datetime_str": "2026-12-19 21:25:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "Sansür, mali kıskaç, denetim... Türkiye’de dizi sektörüne ne oldu?",
+    "link": "https://www.evrensel.net/haber/6014710/sansur-mali-kiskac-denetim-turkiye-de-dizi-sektorune-ne-oldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797715500.0,
+    "datetime_str": "2026-12-19 21:25:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -965,7 +1781,7 @@
     "link": "https://www.cnnturk.com/dunya/fransada-sular-durulmuyor-sari-yelekliler-yeniden-sokaklarda-370-gozalti-3509354",
     "timestamp": 1797715303.0,
     "datetime_str": "2026-12-19 21:21:43",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -973,7 +1789,7 @@
     "link": "https://www.aksam.com.tr/spor/besiktasa-leandro-trossarddan-iyi-/haber-1723885",
     "timestamp": 1797715260.0,
     "datetime_str": "2026-12-19 21:21:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -981,7 +1797,7 @@
     "link": "https://www.karar.com/guncel-haberler/kirmizi-bultenle-aranan-suc-orgutu-yoneticisi-lider-camgoz-turkiyeye-2091388",
     "timestamp": 1797715225.0,
     "datetime_str": "2026-12-19 21:20:25",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Medyascope",
@@ -989,7 +1805,23 @@
     "link": "https://medyascope.tv/2026/12/20/recep-karagoz-yazdi-turkiye-demokratik-gecise-hazir-mi/",
     "timestamp": 1797715200.0,
     "datetime_str": "2026-12-19 21:20:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "İnsanca yaşayacak ücret için birlikten başka güç, mücadeleden başka çıkış yok!",
+    "link": "https://www.evrensel.net/haber/6014703/insanca-yasayacak-ucret-icin-birlikten-baska-guc-mucadeleden-baska-cikis-yok?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797715200.0,
+    "datetime_str": "2026-12-19 21:20:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "MESEM’li gençlerin de gözü kulağı asgari ücret zammında",
+    "link": "https://www.evrensel.net/haber/6014704/mesem-li-genclerin-de-gozu-kulagi-asgari-ucret-zamminda?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797715200.0,
+    "datetime_str": "2026-12-19 21:20:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -997,7 +1829,7 @@
     "link": "https://www.karar.com/hayat-haberleri/haysiyet-dizisinden-transfer-oldu-aybuke-yilmaz-yeni-dizisiyle-2091387",
     "timestamp": 1797715200.0,
     "datetime_str": "2026-12-19 21:20:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "OdaTV",
@@ -1005,7 +1837,7 @@
     "link": "https://www.odatv.com/guncel/doku-bozuklugu-kaydi-ile-gece-yarisi-cinsiyet-degistirme-ameliyatlari-120176096",
     "timestamp": 1797715142.0,
     "datetime_str": "2026-12-19 21:19:02",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Cumhuriyet",
@@ -1013,7 +1845,7 @@
     "link": "https://www.cumhuriyet.com.tr/turkiye/erzurum-a-inen-yolcu-ucaginin-kapisi-soguktan-dondu-2566478",
     "timestamp": 1797715140.0,
     "datetime_str": "2026-12-19 21:19:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Sözcü Spor",
@@ -1021,7 +1853,7 @@
     "link": "https://www.sozcu.com.tr/abd-li-meclis-uyesinden-cok-konusulacak-iddia-israil-lobisi-30-milyon-dolar-harcadi-p392066",
     "timestamp": 1797714996.0,
     "datetime_str": "2026-12-19 21:16:36",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Yeni Şafak",
@@ -1029,7 +1861,7 @@
     "link": "https://www.yenisafak.com/video/gundem/bakan-ciftci-genclerin-hayalini-gerceklestirdi-kudus-valisi-oldugunuz-gun-arkanizda-namaz-kilacagiz-4884245",
     "timestamp": 1797714930.0,
     "datetime_str": "2026-12-19 21:15:30",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Habertürk",
@@ -1037,7 +1869,7 @@
     "link": "https://www.haberturk.com/bilgi/foto/cilgin-sayisal-loto-sonuclari-aciklaniyor-milli-piyango-online-19-aralik-2026-sayisal-loto-cekilis-sonuclari-sorgula-ekrani-3936286",
     "timestamp": 1797714909.0,
     "datetime_str": "2026-12-19 21:15:09",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Medyascope",
@@ -1045,7 +1877,15 @@
     "link": "https://medyascope.tv/2026/12/20/ruveyda-yilmaz-esin-yardim-yazdi-birikime-haset-kutuplasmadan-muglakliga/",
     "timestamp": 1797714900.0,
     "datetime_str": "2026-12-19 21:15:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "Susuz Yaz, RTÜK ve reyting kıskacında",
+    "link": "https://www.evrensel.net/haber/6014694/susuz-yaz-rtuk-ve-reyting-kiskacinda?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797714900.0,
+    "datetime_str": "2026-12-19 21:15:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1053,7 +1893,7 @@
     "link": "https://www.aydinlik.com.tr/haber/memisoglu-her-gun-3-milyon-kisiye-saglik-hizmeti-604397",
     "timestamp": 1797714900.0,
     "datetime_str": "2026-12-19 21:15:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Habertürk",
@@ -1061,7 +1901,7 @@
     "link": "https://www.haberturk.com/bilgi/foto/emekli-promosyon-kampanyasi-bankalar-yarisiyor-aralik-2026-emekli-maas-promosyon-veren-banka-hangisi-ve-ne-kadar-veriyor-3936307",
     "timestamp": 1797714868.0,
     "datetime_str": "2026-12-19 21:14:28",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Habertürk",
@@ -1069,7 +1909,7 @@
     "link": "https://www.haberturk.com/bilgi/foto/ramazan-ne-zaman-2026-2027-diyanet-takvimi-ile-ramazan-ne-zaman-basliyor-ve-bitiyor-ilk-oruc-hangi-gun-3936332",
     "timestamp": 1797714845.0,
     "datetime_str": "2026-12-19 21:14:05",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Habertürk",
@@ -1077,7 +1917,7 @@
     "link": "https://www.haberturk.com/bilgi/foto/emekli-zammi-ne-kadar-olacak-ssk-bagkur-emekli-maas-zammi-ne-zaman-aciklanacak-hangi-tarihte-emekliye-refah-payi-gelecek-mi-3936320",
     "timestamp": 1797714827.0,
     "datetime_str": "2026-12-19 21:13:47",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "CNN Türk",
@@ -1085,7 +1925,7 @@
     "link": "https://www.cnnturk.com/video/turkiye/ozelden-cumhurbaskani-adayligi-icin-dikkat-ceken-aciklamalar-3509351",
     "timestamp": 1797714786.0,
     "datetime_str": "2026-12-19 21:13:06",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Cumhuriyet",
@@ -1093,7 +1933,7 @@
     "link": "https://www.cumhuriyet.com.tr/egitim/aol-sinavlari-ne-zaman-saat-kacta-acik-ogretim-lisesi-1-donem-sinavlari-kac-dakika-surecek-2566477",
     "timestamp": 1797714780.0,
     "datetime_str": "2026-12-19 21:13:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Yeni Şafak",
@@ -1101,7 +1941,7 @@
     "link": "https://www.yenisafak.com/gundem/gida-dedektifinin-bakan-bolati-hedef-alan-sevginli-fotograf-iddialarina-bakanliktan-yalanlama-gercekler-ve-tarihler-tek-tek-aciklandi-4884244",
     "timestamp": 1797714748.0,
     "datetime_str": "2026-12-19 21:12:28",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Milliyet",
@@ -1109,7 +1949,7 @@
     "link": "https://www.milliyet.com.tr/dunya/fransada-sokaklar-yine-yangin-yeri-sokaklar-karisti-polisten-sert-mudahale-7725147",
     "timestamp": 1797714745.0,
     "datetime_str": "2026-12-19 21:12:25",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Habertürk",
@@ -1117,7 +1957,39 @@
     "link": "https://www.haberturk.com/bilgi/kisin-grip-saniliyor-ama-daha-ciddi-olabilir-65-yas-ustunde-risk-artiyor-3934905",
     "timestamp": 1797714621.0,
     "datetime_str": "2026-12-19 21:10:21",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "Taşacak Bu Deniz’de maden propagandası: Araklı’nın üstü TRT, altı maden",
+    "link": "https://www.evrensel.net/haber/6014693/tasacak-bu-deniz-de-maden-propagandasi-arakli-nin-ustu-trt-alti-maden?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797714600.0,
+    "datetime_str": "2026-12-19 21:10:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "Kâr onların, fatura bizim bunu kabul etmeyelim",
+    "link": "https://www.evrensel.net/haber/6014709/kr-onlarin-fatura-bizim-bunu-kabul-etmeyelim?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797714600.0,
+    "datetime_str": "2026-12-19 21:10:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "Fransa hükümeti ile Renault’yu karşı karşıya getiren Bursa kavgası: Türkiye’de işçilik yüzde 73.6 daha ucuz",
+    "link": "https://www.evrensel.net/haber/6014712/fransa-hukumeti-ile-renault-yu-karsi-karsiya-getiren-bursa-kavgasi-turkiye-de-iscilik-yuzde-736-daha-ucuz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797714600.0,
+    "datetime_str": "2026-12-19 21:10:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "Made in Europe: Sermayeye kapı, işçiye duvar",
+    "link": "https://www.evrensel.net/haber/6014713/made-in-europe-sermayeye-kapi-isciye-duvar?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797714600.0,
+    "datetime_str": "2026-12-19 21:10:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -1125,7 +1997,7 @@
     "link": "https://www.aksam.com.tr/guncel/fethiye-aciklarinda-4-buyuklugunde-deprem-meydana-geldi/haber-1723884",
     "timestamp": 1797714600.0,
     "datetime_str": "2026-12-19 21:10:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Habertürk",
@@ -1133,7 +2005,7 @@
     "link": "https://www.haberturk.com/bilgi/aralik-bitmeden-perdelerinizi-yikayin-nedeni-sasirtiyor-3935796",
     "timestamp": 1797714582.0,
     "datetime_str": "2026-12-19 21:09:42",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Habertürk",
@@ -1141,7 +2013,15 @@
     "link": "https://www.haberturk.com/bilgi/evde-cicek-yetistirenler-dikkat-kis-aylarinda-yapilan-sulama-hatasi-3936084",
     "timestamp": 1797714564.0,
     "datetime_str": "2026-12-19 21:09:24",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "‘Yoksulluğu reçete yazarak tedavi edemeyiz’",
+    "link": "https://www.evrensel.net/haber/6014679/yoksullugu-recete-yazarak-tedavi-edemeyiz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797714420.0,
+    "datetime_str": "2026-12-19 21:07:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -1149,7 +2029,7 @@
     "link": "https://www.aksam.com.tr/spor/borussia-dortmundtan-sok-puan-kaybi/haber-1723883",
     "timestamp": 1797714420.0,
     "datetime_str": "2026-12-19 21:07:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Habertürk",
@@ -1157,7 +2037,7 @@
     "link": "https://www.haberturk.com/bilgi/foto/sabahlari-camlarda-su-damlalari-goruyorsaniz-dikkat-sorun-pencerede-degil-evin-havasinda-3936347",
     "timestamp": 1797714389.0,
     "datetime_str": "2026-12-19 21:06:29",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Cumhuriyet",
@@ -1165,7 +2045,7 @@
     "link": "https://www.cumhuriyet.com.tr/turkiye/kirmizi-bultenle-aranan-suc-orgutu-lideri-camgoz-turkiye-ye-getirildi-2566476",
     "timestamp": 1797714360.0,
     "datetime_str": "2026-12-19 21:06:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Akşam",
@@ -1173,7 +2053,7 @@
     "link": "https://www.aksam.com.tr/guncel/kirmizi-bultenle-araniyordu-suc-orgutu-elebasi-lideri-arjantinde-yakalandi/haber-1723882",
     "timestamp": 1797714360.0,
     "datetime_str": "2026-12-19 21:06:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Yeni Şafak",
@@ -1181,7 +2061,7 @@
     "link": "https://www.yenisafak.com/gundem/muglada-korkutan-deprem-afad-detaylari-duyurdu-4884243",
     "timestamp": 1797714329.0,
     "datetime_str": "2026-12-19 21:05:29",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Medyascope",
@@ -1189,7 +2069,15 @@
     "link": "https://medyascope.tv/2026/12/20/gulener-kirnali-yazdi-abd-cin-rekabetinin-golgesinde-orta-gucler-g20den-turkiyeye/",
     "timestamp": 1797714300.0,
     "datetime_str": "2026-12-19 21:05:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
+  },
+  {
+    "source": "Evrensel",
+    "title": "Nasıl geçineceğiz, nasıl yaşayacağız?",
+    "link": "https://www.evrensel.net/haber/6014681/nasil-gecinecegiz-nasil-yasayacagiz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+    "timestamp": 1797714240.0,
+    "datetime_str": "2026-12-19 21:04:00",
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1197,7 +2085,7 @@
     "link": "https://www.aydinlik.com.tr/haber/pizzaballa-filistinlilerin-onurlu-yasama-hakki-var-604396",
     "timestamp": 1797714231.0,
     "datetime_str": "2026-12-19 21:03:51",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Cumhuriyet",
@@ -1205,7 +2093,7 @@
     "link": "https://www.cumhuriyet.com.tr/turkiye/ege-ve-akdeniz-de-pes-pese-deprem-2566475",
     "timestamp": 1797714120.0,
     "datetime_str": "2026-12-19 21:02:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1213,7 +2101,7 @@
     "link": "https://www.karar.com/guncel-haberler/yeni-parti-lideri-ozel-mhp-liderine-seslendi-devlet-bey-keske-secim-dese-2091365",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1221,7 +2109,7 @@
     "link": "https://www.karar.com/kultur-sanat-haberleri/bagliligin-her-turu-bagimlilikla-esdeger-2091366",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1229,7 +2117,7 @@
     "link": "https://www.karar.com/kultur-sanat-haberleri/musluman-kalarak-siir-yazmak-2091367",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1237,7 +2125,7 @@
     "link": "https://www.karar.com/ekonomi-haberleri/sifirda-yil-sonu-kampanyalari-pazarlik-payini-artirdi-ikinci-elde-2091369",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1245,7 +2133,7 @@
     "link": "https://www.karar.com/gorusler/dini-en-cok-kim-yipratir-2091371",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1253,7 +2141,7 @@
     "link": "https://www.karar.com/yazarlar/gamze-demirel/herkes-gozlere-iyi-geldigini-biliyor-peki-ya-diger-faydalari-1610266",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1261,7 +2149,7 @@
     "link": "https://www.karar.com/yazarlar/yusuf-ziya-comert/gazali-yenilince-biz-de-mi-yenildik-1610267",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1269,7 +2157,7 @@
     "link": "https://www.karar.com/yazarlar/mikdat-karaalioglu/eyy-avrupa-is-birligine-ne-dersin-1610268",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1277,7 +2165,7 @@
     "link": "https://www.karar.com/yazarlar/mensur-akgun/bir-yilin-daha-sonuna-gelirken-1610269",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1285,7 +2173,7 @@
     "link": "https://www.karar.com/yazarlar/fehmi-koru/ockhamin-usturasi-iskenderin-kilici-1610270",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1293,7 +2181,7 @@
     "link": "https://www.karar.com/yazarlar/ahmet-tasgetiren/ahir-zaman-mi-1610271",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1301,7 +2189,7 @@
     "link": "https://www.karar.com/yazarlar/taha-akyol/muhtesem-yuzyil-ve-turkiye-yuzyili-1610272",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1309,7 +2197,7 @@
     "link": "https://www.karar.com/yazarlar/bekir-fuat/enver-pasa-ile-muhsin-yazicioglunun-garipligini-konusalim-1610273",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1317,7 +2205,7 @@
     "link": "https://www.karar.com/yazarlar/iskender-oksuz/ekonomist-olsam-mi-1610274",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1325,7 +2213,7 @@
     "link": "https://www.karar.com/yazarlar/bulent-tuncay/bu-futbol-mu-1610275",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1333,7 +2221,7 @@
     "link": "https://www.karar.com/yazarlar/aynur-tas/en-uzun-gecede-yeni-bir-yapi-kis-gundonumu-oglak-sezonu-ve-haftalik-1610276",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1341,7 +2229,7 @@
     "link": "https://www.karar.com/yazarlar/kerime-yildiz/boru-yetmedi-1610277",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1349,7 +2237,7 @@
     "link": "https://www.aydinlik.com.tr/koseyazisi/vahdettinin-hali-ve-tbmm-hukumetinin-resmen-tesekkul-etmesi-604358",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1357,7 +2245,7 @@
     "link": "https://www.aydinlik.com.tr/haber/avrupa-borc-kiskacinda-604359",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1365,7 +2253,7 @@
     "link": "https://www.aydinlik.com.tr/koseyazisi/neoliberaller-simdi-neyi-savunacak-604360",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1373,7 +2261,7 @@
     "link": "https://www.aydinlik.com.tr/haber/ithalata-2-milyar-dolar-harcandi-etin-fiyati-dusmedi-604361",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1381,7 +2269,7 @@
     "link": "https://www.aydinlik.com.tr/haber/bandirmalilardan-yeni-atik-tesisine-tepki-alternatif-yer-bulunmali-604362",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1389,7 +2277,7 @@
     "link": "https://www.aydinlik.com.tr/haber/icap-nobetinde-ucret-karari-604363",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1397,7 +2285,7 @@
     "link": "https://www.aydinlik.com.tr/haber/yargitay-zam-verilmeyen-iscinin-hakkini-korudu-604364",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1405,7 +2293,7 @@
     "link": "https://www.aydinlik.com.tr/haber/100-yilinda-musul-meselesi-sempozyumu-duzenlendi-sovyetler-seyh-sait-ve-musul-meselesinde-turkiyenin-yanindaydi-604365",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1413,7 +2301,7 @@
     "link": "https://www.aydinlik.com.tr/haber/bir-cenazeden-daha-fazlasi-yazicioglu-ailesi-avukatinin-yaninda-604366",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1421,7 +2309,7 @@
     "link": "https://www.aydinlik.com.tr/haber/rus-buyukelci-karlov-unutulmadi-604367",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1429,7 +2317,7 @@
     "link": "https://www.aydinlik.com.tr/koseyazisi/hala-abd-planinin-farkinda-degil-miyiz-604369",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1437,7 +2325,7 @@
     "link": "https://www.aydinlik.com.tr/haber/hirsizin-partisi-olmaz-mhp-fon-vurgununun-bilancosunu-istedi-604370",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1445,7 +2333,7 @@
     "link": "https://www.aydinlik.com.tr/haber/egede-firtina-zamani-604371",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1453,7 +2341,7 @@
     "link": "https://www.aydinlik.com.tr/koseyazisi/bilgisayarin-insani-kesfi-2-604372",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1461,7 +2349,7 @@
     "link": "https://www.aydinlik.com.tr/haber/kuba-butun-halkiyla-savunmaya-hazirlaniyor-604373",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1469,7 +2357,7 @@
     "link": "https://www.aydinlik.com.tr/haber/emekli-kurmay-albay-tascioglu-aydinlika-konustu-hedefleri-bolgeyi-turklere-ait-olmaktan-cikarmak-604374",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1477,7 +2365,7 @@
     "link": "https://www.aydinlik.com.tr/haber/253-hat-albumu-dijital-erisime-acildi-604375",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Aydınlık",
@@ -1485,7 +2373,7 @@
     "link": "https://www.aydinlik.com.tr/koseyazisi/insaati-bir-turlu-bitemeyen-insanoglu-604376",
     "timestamp": 1797714060.0,
     "datetime_str": "2026-12-19 21:01:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Karar",
@@ -1493,7 +2381,7 @@
     "link": "https://www.karar.com/saglik-haberleri/cocugunuza-telefon-verirken-iki-kez-dusunun-yeme-bozuklugu-riskini-2091386",
     "timestamp": 1797714032.0,
     "datetime_str": "2026-12-19 21:00:32",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Cumhuriyet",
@@ -1501,7 +2389,7 @@
     "link": "https://www.cumhuriyet.com.tr/resmi-ilanlar/t-c-germencik-1-asliye-hukuk-mahkemesi-2566418",
     "timestamp": 1797714000.0,
     "datetime_str": "2026-12-19 21:00:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   },
   {
     "source": "Cumhuriyet",
@@ -1509,894 +2397,6 @@
     "link": "https://www.cumhuriyet.com.tr/resmi-ilanlar/t-c-unye-kadastro-mahkemesi-2566419",
     "timestamp": 1797714000.0,
     "datetime_str": "2026-12-19 21:00:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Cumhuriyet",
-    "title": "T.C. ANKARA 9. SULH HUKUK MAHKEMESİ",
-    "link": "https://www.cumhuriyet.com.tr/resmi-ilanlar/t-c-ankara-9-sulh-hukuk-mahkemesi-2566420",
-    "timestamp": 1797714000.0,
-    "datetime_str": "2026-12-19 21:00:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Karar",
-    "title": "Son dakika!.. Ufuk Karcı’yı kaybettik",
-    "link": "https://www.karar.com/guncel-haberler/son-dakika-ufuk-karciyi-kaybettik-2091384",
-    "timestamp": 1797713820.0,
-    "datetime_str": "2026-12-19 20:57:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "CNN Türk",
-    "title": "Galatasaray 1-1 Alanyaspor Maç Özeti | Lider, evinde Alanyaspor'a takıldı",
-    "link": "https://www.cnnturk.com/spor/futbol/live-galatasaray-1-1-alanyaspor-mac-ozeti-lider-evinde-alanyaspora-takildi-3509274",
-    "timestamp": 1797713701.0,
-    "datetime_str": "2026-12-19 20:55:01",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Karar",
-    "title": "Muğla'da 4 büyüklüğünde deprem",
-    "link": "https://www.karar.com/guncel-haberler/muglada-4-buyuklugunde-sallandi-2091383",
-    "timestamp": 1797713700.0,
-    "datetime_str": "2026-12-19 20:55:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Hürriyet",
-    "title": "Son dakika... Fethiye Körfezi'nde 4 büyüklüğünde deprem",
-    "link": "https://www.hurriyet.com.tr/gundem/son-dakika-fethiye-korfezinde-4-buyuklugunde-deprem-43420330",
-    "timestamp": 1797713638.0,
-    "datetime_str": "2026-12-19 20:53:58",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Türkiye Gazetesi",
-    "title": "Muğla'da 4 büyüklüğünde deprem!",
-    "link": "https://www.turkiyegazetesi.com.tr/gundem/muglada-4-buyuklugunde-deprem-afad-ilk-verileri-paylasti-1837031",
-    "timestamp": 1797713603.0,
-    "datetime_str": "2026-12-19 20:53:23",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Diken",
-    "title": "'Çığır açan' araştırma: Bilişsel kapasitenin zirvesi 20'li yaşlarda değil",
-    "link": "https://www.diken.com.tr/cigir-acan-arastirma-bilissel-kapasitenin-zirvesi-20li-yaslarda-degil/?utm_source=rss&utm_medium=rss&utm_campaign=cigir-acan-arastirma-bilissel-kapasitenin-zirvesi-20li-yaslarda-degil",
-    "timestamp": 1797713584.0,
-    "datetime_str": "2026-12-19 20:53:04",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "Şoför ekmek almaya gitti, freni boşalan otobüs ortalığı birbirine kattı: İki kişi yaralandı",
-    "link": "https://www.yenisafak.com/gundem/sofor-ekmek-almaya-gitti-freni-bosalan-otobus-ortaligi-birbirine-katti-iki-kisi-yaralandi-4884242",
-    "timestamp": 1797713577.0,
-    "datetime_str": "2026-12-19 20:52:57",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "OdaTV",
-    "title": "Türkgün gazetesi şampiyon oldu",
-    "link": "https://www.odatv.com/guncel/turkgun-gazetesi-sampiyon-oldu-120176095",
-    "timestamp": 1797713194.0,
-    "datetime_str": "2026-12-19 20:46:34",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "CNN Türk",
-    "title": "138 kişi ölmüştü: İtfaiyeciler ek mesai için ateşe vermişler",
-    "link": "https://www.cnnturk.com/video/dunya/138-kisi-olmustu-itfaiyeciler-ek-mesai-icin-atese-vermisler-3509350",
-    "timestamp": 1797713152.0,
-    "datetime_str": "2026-12-19 20:45:52",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "CNN Türk",
-    "title": "Boşanma davasında sahte evrak skandalı! 2 polis görevden uzaklaştırıldı",
-    "link": "https://www.cnnturk.com/turkiye/bosanma-davasinda-sahte-evrak-skandali-2-polis-gorevden-uzaklastirildi-3509349",
-    "timestamp": 1797713145.0,
-    "datetime_str": "2026-12-19 20:45:45",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Türkiye Gazetesi",
-    "title": "Cedric: \"Zor bir deplasmandan puan aldık\"",
-    "link": "https://www.turkiyegazetesi.com.tr/spor/ivan-cedric-zor-bir-deplasmandan-puan-aldik-1837030",
-    "timestamp": 1797713095.0,
-    "datetime_str": "2026-12-19 20:44:55",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Cumhuriyet",
-    "title": "NATO yetkilisinden üye ülkelerdeki şirketlere 'savaş hazırlıklığı' çağrısı",
-    "link": "https://www.cumhuriyet.com.tr/dunya/nato-yetkilisinden-uye-ulkelerdeki-sirketlere-savas-hazirlikligi-cagrisi-2566470",
-    "timestamp": 1797712980.0,
-    "datetime_str": "2026-12-19 20:43:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "Kırmızı bültenle aranıyordu, 16 ayrı yakalama emri vardı: Lider Camgöz Türkiye'ye getirildi",
-    "link": "https://www.yenisafak.com/gundem/lider-camgoz-kimdir-arjantinde-yakalanan-suc-orgutu-elebasi-turkiyeye-getirildi-4884241",
-    "timestamp": 1797712836.0,
-    "datetime_str": "2026-12-19 20:40:36",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Cumhuriyet",
-    "title": "Epic Games'in 20 Aralık'a kadar ücretsiz verdiği oyun belli oldu",
-    "link": "https://www.cumhuriyet.com.tr/bilim-teknoloji/epic-games-in-20-aralik-a-kadar-ucretsiz-verdigi-oyun-belli-oldu-2566468",
-    "timestamp": 1797712800.0,
-    "datetime_str": "2026-12-19 20:40:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Hürriyet",
-    "title": "Esenyurt’ta seccadeyi ateşe veren kadın hakkında ‘toplumsal değerler eğitimi’ şartıyla ev hapsi",
-    "link": "https://www.hurriyet.com.tr/gundem/esenyurtta-seccadeyi-atese-veren-kadin-hakkinda-toplumsal-degerler-egitimi-sartiyla-ev-hapsi-43420327",
-    "timestamp": 1797712680.0,
-    "datetime_str": "2026-12-19 20:38:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Sözcü Spor",
-    "title": "8 gol yiyen takımın teknik direktöründen basın toplantısında olay istek! Kimse ne olduğunu anlayamadı",
-    "link": "https://www.sozcu.com.tr/8-gol-yiyen-takimin-teknik-direktorunden-basin-toplantisinda-olay-istek-kimse-ne-oldugunu-anlayamadi-p392063",
-    "timestamp": 1797712658.0,
-    "datetime_str": "2026-12-19 20:37:38",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Karar",
-    "title": "Avrupa fabrikalarında alarm zilleri çalıyor: Stellantis çareyi Almanya'da Çinli otomobil üretmekte buldu",
-    "link": "https://www.karar.com/ekonomi-haberleri/opel-fabrikasinda-cinli-otomobil-mi-uretilecek-cinli-otomobil-2091380",
-    "timestamp": 1797712620.0,
-    "datetime_str": "2026-12-19 20:37:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Diken",
-    "title": "TTB: Tayfun Kahraman'ın sağlığından Anayasa'yı uygulamayanlar sorumlu",
-    "link": "https://www.diken.com.tr/ttb-tayfun-kahramanin-sagligindan-anayasayi-uygulamayanlar-sorumlu/?utm_source=rss&utm_medium=rss&utm_campaign=ttb-tayfun-kahramanin-sagligindan-anayasayi-uygulamayanlar-sorumlu",
-    "timestamp": 1797712533.0,
-    "datetime_str": "2026-12-19 20:35:33",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Cumhuriyet",
-    "title": "Özel Sektör Öğretmenleri Sendikası: Şişli Evrim Okulları’na açılan sendikal tazminat davası reddedildi",
-    "link": "https://www.cumhuriyet.com.tr/turkiye/ozel-sektor-ogretmenleri-sendikasi-sisli-evrim-okullari-na-acilan-sendikal-tazminat-davasi-reddedildi-2566465",
-    "timestamp": 1797712380.0,
-    "datetime_str": "2026-12-19 20:33:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "OdaTV",
-    "title": "Fransa karıştı: Sokaklar savaş alanına döndü",
-    "link": "https://www.odatv.com/dunya/fransa-karisti-sokaklar-savas-alanina-dondu-120176094",
-    "timestamp": 1797712373.0,
-    "datetime_str": "2026-12-19 20:32:53",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Sözcü Spor",
-    "title": "Erzurum’da dondurucu soğuk uçağın kapısını dondurdu",
-    "link": "https://www.sozcu.com.tr/erzurum-da-dondurucu-soguk-ucagin-kapisini-dondurdu-p392060",
-    "timestamp": 1797712306.0,
-    "datetime_str": "2026-12-19 20:31:46",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Habertürk",
-    "title": "Erzurum'da yolcu uçağının kapısı dondu",
-    "link": "https://www.haberturk.com/gundem/erzurum-havalimani-nda-soguktan-donan-ucagin-kapisi-ekiplerin-mudahalesiyle-acildi-3936346",
-    "timestamp": 1797712222.0,
-    "datetime_str": "2026-12-19 20:30:22",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "NTV",
-    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 19 Aralık 2026",
-    "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-19-aralik-2026-1756198",
-    "timestamp": 1797712200.0,
-    "datetime_str": "2026-12-19 20:30:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Aydınlık",
-    "title": "Esenyurt’ta seccadeyi yakan şüpheliye ev hapsi ve eğitim şartı",
-    "link": "https://www.aydinlik.com.tr/haber/esenyurtta-seccade-olayinda-ev-hapsi-karari-604395",
-    "timestamp": 1797712200.0,
-    "datetime_str": "2026-12-19 20:30:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "Rum gazetesinden Türklere yönelik katliamın itirafı: EOKA'nın vahşetini satır satır yazdılar",
-    "link": "https://www.yenisafak.com/dunya/rum-gazetesinden-turklere-yonelik-katliamin-itirafi-eokanin-vahsetini-satir-satir-yazdilar-4884240",
-    "timestamp": 1797712147.0,
-    "datetime_str": "2026-12-19 20:29:07",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Habertürk",
-    "title": "Liverpool, Tottenham'ı Gakpo'yla geçti!",
-    "link": "https://www.haberturk.com/spor/liverpool-tottenham-mac-sonucu-iste-liverpool-tottenham-maci-ozeti-ve-golleri-ingiltere-premier-ligi-3936345",
-    "timestamp": 1797712013.0,
-    "datetime_str": "2026-12-19 20:26:53",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "Erzurum'da şaşkına çeviren olay: Uçağın kapısı dondu, yolcular inemedi",
-    "link": "https://www.yenisafak.com/galeri/gundem/erzurumda-ucagin-kapisi-dondu-eksi-21-derecede-yolcular-ucakta-mahsur-kaldi-4884239",
-    "timestamp": 1797711940.0,
-    "datetime_str": "2026-12-19 20:25:40",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Cumhuriyet",
-    "title": "Rafael Leao'dan Galatasaray taraftarına müjde",
-    "link": "https://www.cumhuriyet.com.tr/spor/rafael-leao-dan-galatasaray-taraftarina-mujde-2566463",
-    "timestamp": 1797711900.0,
-    "datetime_str": "2026-12-19 20:25:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "CNN Türk",
-    "title": "Müteahhitlere yeni kurallar",
-    "link": "https://www.cnnturk.com/video/ekonomi/muteahhitlere-yeni-kurallar-3509345",
-    "timestamp": 1797711879.0,
-    "datetime_str": "2026-12-19 20:24:39",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Diken",
-    "title": "Yapay zekayla ilahi yapan şarkıcı: Bu görevi bana Tanrı verdi",
-    "link": "https://www.diken.com.tr/yapay-zekayla-ilahi-yapan-sarkici-bu-gorevi-bana-tanri-verdi/?utm_source=rss&utm_medium=rss&utm_campaign=yapay-zekayla-ilahi-yapan-sarkici-bu-gorevi-bana-tanri-verdi",
-    "timestamp": 1797711778.0,
-    "datetime_str": "2026-12-19 20:22:58",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Sözcü Spor",
-    "title": "Okan Buruk’tan TFF’ye fikstür tepkisi: ‘Keşke Süper Kupa olmasaydı’",
-    "link": "https://www.sozcu.com.tr/okan-buruk-tan-tff-ye-fikstur-tepkisi-keske-super-kupa-olmasaydi-p392061",
-    "timestamp": 1797711633.0,
-    "datetime_str": "2026-12-19 20:20:33",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Hürriyet",
-    "title": "Erzurum'a inen yolcu uçağının kapısı dondu",
-    "link": "https://www.hurriyet.com.tr/gundem/erzuruma-inen-yolcu-ucaginin-kapisi-dondu-43420326",
-    "timestamp": 1797711600.0,
-    "datetime_str": "2026-12-19 20:20:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Karar",
-    "title": "Annesinin evine gideceğini söylemişti: 3 çocuk babası aracının yanında ölü bulundu",
-    "link": "https://www.karar.com/guncel-haberler/annesinin-evine-gidecegini-soylemisti-3-cocuk-babasi-aracinin-yaninda-2091378",
-    "timestamp": 1797711398.0,
-    "datetime_str": "2026-12-19 20:16:38",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Aydınlık",
-    "title": "GRTC, araştırma programına kabul edilen 50 öğrenciye tablet verdi",
-    "link": "https://www.aydinlik.com.tr/haber/kutahyada-50-ogrenciye-tablet-destegi-saglandi-604394",
-    "timestamp": 1797711300.0,
-    "datetime_str": "2026-12-19 20:15:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "İçişleri Bakanlığı’ndan deprem bölgesi açıklaması: Kırsaldaki kalıcı konutların bağlantı yolları tamamlandı",
-    "link": "https://www.yenisafak.com/video/gundem/icisleri-bakanligindan-deprem-bolgesi-aciklamasi-kirsaldaki-kalici-konutlarin-baglanti-yollari-tamamlandi-4884234",
-    "timestamp": 1797711240.0,
-    "datetime_str": "2026-12-19 20:14:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Karar",
-    "title": "Gençlere eğitim, askerlik ve evlilik desteği: Bursa’da Engelsiz Kulüp uygulamasıyla yeni dönem başladı",
-    "link": "https://www.karar.com/guncel-haberler/genclere-egitim-askerlik-ve-evlilik-destegi-bursada-engelsiz-kulup-2091377",
-    "timestamp": 1797711191.0,
-    "datetime_str": "2026-12-19 20:13:11",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "Şanlıurfa-Gaziantep yolunda feci kaza: Bir ölü yedi yaralı",
-    "link": "https://www.yenisafak.com/gundem/sanliurfa-gaziantep-yolunda-feci-kaza-bir-olu-yedi-yarali-4884238",
-    "timestamp": 1797711049.0,
-    "datetime_str": "2026-12-19 20:10:49",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "CNN Türk",
-    "title": "Hürmüz Boğazı'nda gerilim tırmanıyor! İki tankerde daha patlama",
-    "link": "https://www.cnnturk.com/dunya/--hurmuz-bogazinda-gerilim-tirmaniyor-iki-tankerde-daha-patlama-3509342",
-    "timestamp": 1797710916.0,
-    "datetime_str": "2026-12-19 20:08:36",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Cumhuriyet",
-    "title": "Samsun’da 3 çocuk babası aracının yanında ölü bulundu",
-    "link": "https://www.cumhuriyet.com.tr/turkiye/samsun-da-3-cocuk-babasi-aracinin-yaninda-olu-bulundu-2566460",
-    "timestamp": 1797710880.0,
-    "datetime_str": "2026-12-19 20:08:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "OdaTV",
-    "title": "A Milli Takım'ın ilk kaptanı hayatını kaybetti",
-    "link": "https://www.odatv.com/spor/a-milli-takimin-ilk-kaptani-hayatini-kaybetti-120176093",
-    "timestamp": 1797710760.0,
-    "datetime_str": "2026-12-19 20:06:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "CNN Türk",
-    "title": "Marketlere bez çanta şartı",
-    "link": "https://www.cnnturk.com/video/turkiye/marketlere-bez-canta-sarti-3509340",
-    "timestamp": 1797710662.0,
-    "datetime_str": "2026-12-19 20:04:22",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Cumhuriyet",
-    "title": "2027 sömestr tatili ne zaman? Yarıyıl tatili kaç gün sürecek?",
-    "link": "https://www.cumhuriyet.com.tr/egitim/2027-somestr-tatili-ne-zaman-yariyil-tatili-kac-gun-surecek-2566459",
-    "timestamp": 1797710640.0,
-    "datetime_str": "2026-12-19 20:04:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Sözcü Spor",
-    "title": "Fransa’da protestolar yeniden alevlendi: Sarı yeleklilere polis ablukası",
-    "link": "https://www.sozcu.com.tr/fransa-da-protestolar-yeniden-alevlendi-sari-yeleklilere-polis-ablukasi-p392059",
-    "timestamp": 1797710627.0,
-    "datetime_str": "2026-12-19 20:03:47",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "Şırnaklı mucitten hayat kurtaracak buluş: Evdeki hurdalarla öyle bir sistem kurdu ki, iki saniyede devreye giriyor",
-    "link": "https://www.yenisafak.com/galeri/gundem/sirnakli-mucitten-havuzlarda-bogulmayi-onleyen-sistem-2-3-saniyede-hayat-kurtariyor-4884237",
-    "timestamp": 1797710620.0,
-    "datetime_str": "2026-12-19 20:03:40",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Habertürk",
-    "title": "Van'da depo alevlere teslim oldu",
-    "link": "https://www.haberturk.com/gundem/van-in-ipekyolu-ilcesinde-insaat-malzemeleri-deposunda-cikan-yangina-mudahale-ediliyor-3936344",
-    "timestamp": 1797710599.0,
-    "datetime_str": "2026-12-19 20:03:19",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "CNN Türk",
-    "title": "Antalya merkezli 9 ilde yasa dışı üreme hücresi operasyonu! 3 şüpheli tutuklandı",
-    "link": "https://www.cnnturk.com/turkiye/antalya-merkezli-9-ilde-yasa-disi-ureme-hucresi-operasyonu-3-supheli-tutuklandi-3509341",
-    "timestamp": 1797710571.0,
-    "datetime_str": "2026-12-19 20:02:51",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Aydınlık",
-    "title": "Kırıkkale'de freni boşalan işçi servisi 2 kişiyi yaraladı",
-    "link": "https://www.aydinlik.com.tr/haber/kirikkalede-freni-bosalan-servis-kazasi-2-yarali-604393",
-    "timestamp": 1797710519.0,
-    "datetime_str": "2026-12-19 20:01:59",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Türkiye Gazetesi",
-    "title": "\"SAVAŞA HAZIR OLUN\"",
-    "link": "https://www.turkiyegazetesi.com.tr/dunya/microsoft-ve-google-da-plana-dahil-nato-savasa-hazir-olun-1837011",
-    "timestamp": 1797710371.0,
-    "datetime_str": "2026-12-19 19:59:31",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "Sırbistan'daki fabrika patlamasında Rus istihbaratına sabotaj suçlaması",
-    "link": "https://www.yenisafak.com/dunya/sirbistandaki-fabrika-patlamasinda-rus-istihbaratina-sabotaj-suclamasi-4884236",
-    "timestamp": 1797710278.0,
-    "datetime_str": "2026-12-19 19:57:58",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Habertürk",
-    "title": "Milan'a Como çelmesi!",
-    "link": "https://www.haberturk.com/spor/milan-como-mac-sonucu-iste-milan-como-maci-ozeti-ve-golleri-italya-serie-a-3936343",
-    "timestamp": 1797710267.0,
-    "datetime_str": "2026-12-19 19:57:47",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "CNN Türk",
-    "title": "İsrail basınından çarpıcı iddia: Trump'ın Eisenkot planı ortaya çıktı!",
-    "link": "https://www.cnnturk.com/dunya/israil-basinindan-carpici-iddia-trumpin-eisenkot-plani-ortaya-cikti-3509338",
-    "timestamp": 1797710239.0,
-    "datetime_str": "2026-12-19 19:57:19",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Habertürk",
-    "title": "Evlilik yolunda ilk adım",
-    "link": "https://www.haberturk.com/magazin/foto/duygu-sarisin-ve-mete-atature-nisanlandi-3936338",
-    "timestamp": 1797710212.0,
-    "datetime_str": "2026-12-19 19:56:52",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Cumhuriyet",
-    "title": "2 saatte 5 günlük yemek hazırlayın: Haftanın her gününe özel 5 şifa deposu tarif",
-    "link": "https://www.cumhuriyet.com.tr/gurme/2-saatte-5-gunluk-yemek-hazirlayin-haftanin-her-gunune-ozel-5-sifa-deposu-tarif-2566456",
-    "timestamp": 1797710040.0,
-    "datetime_str": "2026-12-19 19:54:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Habertürk",
-    "title": "\"Üzüldüğümüz bir gece yaşıyoruz!\"",
-    "link": "https://www.haberturk.com/spor/okan-buruk-uzuldugumuz-bir-gece-yasiyoruz-3936342",
-    "timestamp": 1797710025.0,
-    "datetime_str": "2026-12-19 19:53:45",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "CNN Türk",
-    "title": "Marketlere asgari ücret uyarısı",
-    "link": "https://www.cnnturk.com/video/ekonomi/marketlere-asgari-ucret-uyarisi-3509337",
-    "timestamp": 1797709967.0,
-    "datetime_str": "2026-12-19 19:52:47",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Karar",
-    "title": "Taksilerde yüzde 15'e çıkan komisyon çilesi bitecek: Araçlara TaksiM cihazı takılıyor",
-    "link": "https://www.karar.com/guncel-haberler/taksi-mali-cihaz-ne-zaman-zorunlu-olacak-eski-pos-cihazlari-sokulecek-2091375",
-    "timestamp": 1797709560.0,
-    "datetime_str": "2026-12-19 19:46:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "12 ilde yasa dışı bahis operasyonu: 50 şüpheli cezaevine gönderildi",
-    "link": "https://www.yenisafak.com/gundem/12-ilde-yasa-disi-bahis-operasyonu-50-supheli-cezaevine-gonderildi-4884235",
-    "timestamp": 1797709525.0,
-    "datetime_str": "2026-12-19 19:45:25",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Milliyet",
-    "title": "Sırbistan'daki korkunç mühimmat fabrikası patlaması: ABD istihbaratından 'Rusya' iddiası",
-    "link": "https://www.milliyet.com.tr/dunya/sirbistandaki-korkunc-muhimmat-fabrikasi-patlamasi-abd-istihbaratindan-ruslar-yapti-iddiasi-7725143",
-    "timestamp": 1797709404.0,
-    "datetime_str": "2026-12-19 19:43:24",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "Eskişehir’de gerçeğini aratmayan tren kazası tatbikatı kamerada: Yaralı rolündeki öğrencilerin performansı hayrete düşürdü",
-    "link": "https://www.yenisafak.com/video/gundem/eskisehirde-gercegini-aratmayan-tren-kazasi-tatbikati-kamerada-yarali-rolundeki-ogrencilerin-performansi-hayrete-dusurdu-4880207",
-    "timestamp": 1797709200.0,
-    "datetime_str": "2026-12-19 19:40:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "CNN Türk",
-    "title": "İsrail saldırılarında binlerce çocuk yetim kaldı",
-    "link": "https://www.cnnturk.com/video/dunya/israil-saldirilarinda-binlerce-cocuk-yetim-kaldi-3509334",
-    "timestamp": 1797709154.0,
-    "datetime_str": "2026-12-19 19:39:14",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Türkiye Gazetesi",
-    "title": "\"DÜNYA CEHENNEME DÖNER\"",
-    "link": "https://www.turkiyegazetesi.com.tr/dunya/kuba-liderinden-trumpa-sert-uyari-dunya-cehenneme-doner-1837009",
-    "timestamp": 1797709041.0,
-    "datetime_str": "2026-12-19 19:37:21",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Cumhuriyet",
-    "title": "Borussia Dortmund'a zirve yarışında Leipzig şoku",
-    "link": "https://www.cumhuriyet.com.tr/spor/borussia-dortmund-a-zirve-yarisinda-leipzig-soku-2566452",
-    "timestamp": 1797709020.0,
-    "datetime_str": "2026-12-19 19:37:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Hürriyet",
-    "title": "Yasa dışı bahis operasyonunda 50 tutuklama",
-    "link": "https://www.hurriyet.com.tr/gundem/yasa-disi-bahis-operasyonunda-50-tutuklama-43420298",
-    "timestamp": 1797709017.0,
-    "datetime_str": "2026-12-19 19:36:57",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Habertürk",
-    "title": "\"Bu 1 puan bizim için çok değerli\"",
-    "link": "https://www.haberturk.com/spor/ugur-ucar-bu-1-puan-bizim-icin-cok-degerli-3936340",
-    "timestamp": 1797708930.0,
-    "datetime_str": "2026-12-19 19:35:30",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Hürriyet",
-    "title": "Fransa'da polis göstericilere biber gazıyla müdahale etti",
-    "link": "https://www.hurriyet.com.tr/dunya/fransada-polis-gostericilere-biber-gaziyla-mudahale-etti-43420294",
-    "timestamp": 1797708900.0,
-    "datetime_str": "2026-12-19 19:35:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "Sarp kayalıklara tırmandı, bulduğu şey herkesi şaşırttı: Görenler gözlerine inanamadı",
-    "link": "https://www.yenisafak.com/gundem/malatyada-sarp-kayaliklarda-kaya-bali-ariyor-5-kilograma-kadar-bal-buldu-4884233",
-    "timestamp": 1797708889.0,
-    "datetime_str": "2026-12-19 19:34:49",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Cumhuriyet",
-    "title": "Liverpool, Tottenham'ı Gakpo ile yıktı",
-    "link": "https://www.cumhuriyet.com.tr/spor/liverpool-tottenham-i-gakpo-ile-yikti-2566451",
-    "timestamp": 1797708780.0,
-    "datetime_str": "2026-12-19 19:33:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "Romanya'da Karadeniz alarmı: Hava sahasına giren İHA düşürüldü",
-    "link": "https://www.yenisafak.com/dunya/romanyada-karadeniz-alarmi-hava-sahasina-giren-iha-dusuruldu-4884232",
-    "timestamp": 1797708753.0,
-    "datetime_str": "2026-12-19 19:32:33",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Habertürk",
-    "title": "\"Galatasaray'ın birden fazla gol üretmesi lazımdı!\"",
-    "link": "https://www.haberturk.com/spor/galatasaray-alanyaspor-maci-ht-spor-da-degerlendirildi-galatasaray-in-birden-fazla-gol-uretmesi-lazimdi-3936335",
-    "timestamp": 1797708690.0,
-    "datetime_str": "2026-12-19 19:31:30",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Cumhuriyet",
-    "title": "Kocaeli'de kardeş vahşeti: 19 yaşındaki genç ağabeyini öldürdü",
-    "link": "https://www.cumhuriyet.com.tr/turkiye/kocaeli-de-kardes-vahseti-19-yasindaki-genc-agabeyini-oldurdu-2566450",
-    "timestamp": 1797708600.0,
-    "datetime_str": "2026-12-19 19:30:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Aydınlık",
-    "title": "Aile Çalıştayı sonuç bildirgesi: Dijital risklere karşı koruyucu yaklaşım çağrısı",
-    "link": "https://www.aydinlik.com.tr/haber/4-aile-calistayi-sonuc-bildirgesinde-neler-var-604390",
-    "timestamp": 1797708600.0,
-    "datetime_str": "2026-12-19 19:30:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "CNN Türk",
-    "title": "Seccade yakıp sanal medyada paylaşmıştı! Mahkemeden dikkat çeken karar",
-    "link": "https://www.cnnturk.com/turkiye/seccade-yakip-sanal-medyada-paylasmisti-mahkemeden-dikkat-ceken-karar-3509335",
-    "timestamp": 1797708453.0,
-    "datetime_str": "2026-12-19 19:27:33",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Sözcü Spor",
-    "title": "Bahçeli’den Ebru Yaşar’a başsağlığı mesajı",
-    "link": "https://www.sozcu.com.tr/bahceli-den-ebru-yasar-a-bassagligi-mesaji-p392057",
-    "timestamp": 1797708398.0,
-    "datetime_str": "2026-12-19 19:26:38",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Cumhuriyet",
-    "title": "Şanlıurfa’da tarım işçilerini taşıyan minibüs devrildi: 1 ölü, 7 yaralı",
-    "link": "https://www.cumhuriyet.com.tr/turkiye/sanliurfa-da-tarim-iscilerini-tasiyan-minibus-devrildi-1-olu-7-yarali-2566448",
-    "timestamp": 1797708360.0,
-    "datetime_str": "2026-12-19 19:26:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Aydınlık",
-    "title": "Yukatel Denizli Basket, Pizzabulls Bordo Bandırma'yı 93-85 mağlup etti",
-    "link": "https://www.aydinlik.com.tr/haber/yukatel-denizli-basket-pizzabulls-bordo-bandirmayi-93-85-maglup-etti-604392",
-    "timestamp": 1797708263.0,
-    "datetime_str": "2026-12-19 19:24:23",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Türkiye Gazetesi",
-    "title": "\"KOKUSU SİNMİŞ, ATAMIYORUM\"",
-    "link": "https://www.turkiyegazetesi.com.tr/3-sayfa/erken-dogdu-4-saat-sonra-aci-haberi-geldi-aileden-ihmal-iddiasi-ne-ambulansta-ne-hast-1837008",
-    "timestamp": 1797708201.0,
-    "datetime_str": "2026-12-19 19:23:21",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Habertürk",
-    "title": "Deprem bölgesinde yeni yollar tamamlandı",
-    "link": "https://www.haberturk.com/ekonomi/deprem-bolgesindeki-kirsal-konutlara-ulasimi-saglayan-baglanti-yollari-hizmete-hazir-3936339",
-    "timestamp": 1797708195.0,
-    "datetime_str": "2026-12-19 19:23:15",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Karar",
-    "title": "Büyükşehir’den kira ve nakliye desteği: 18 ay boyunca 20 bin TL, taşınmaya 15 bin TL ödenecek",
-    "link": "https://www.karar.com/guncel-haberler/buyuksehirden-kira-ve-nakliye-destegi-18-ay-boyunca-20-bin-tl-tasinmaya-2091374",
-    "timestamp": 1797708193.0,
-    "datetime_str": "2026-12-19 19:23:13",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Cumhuriyet",
-    "title": "Ege Denizi’nde deprem!",
-    "link": "https://www.cumhuriyet.com.tr/turkiye/ege-denizi-nde-deprem-2566446",
-    "timestamp": 1797708180.0,
-    "datetime_str": "2026-12-19 19:23:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Karar",
-    "title": "Son 10 yılda 12,6 puanlık sert düşüş bile tabloyu değiştirmedi: Türkiye, OECD listesinde zirvede",
-    "link": "https://www.karar.com/guncel-haberler/en-uzun-calisma-saatleri-hangi-ulkede-turkiyede-haftalik-mesai-kac-saat-2091373",
-    "timestamp": 1797708164.0,
-    "datetime_str": "2026-12-19 19:22:44",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Sabah",
-    "title": "İsrail’de sokaklar karıştı! Netanyahu koltuğu kaybetti, savaşı başlattı",
-    "link": "https://www.sabah.com.tr/dunya/israilde-sokaklar-karisti-netanyahu-koltugu-kaybetti-savasi-baslatti-7725555",
-    "timestamp": 1797708153.0,
-    "datetime_str": "2026-12-19 19:22:33",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Milliyet",
-    "title": "NATO yetkilisinden 'savaşa hazırlık' uyarısı! Google'a kritik soru",
-    "link": "https://www.milliyet.com.tr/dunya/nato-yetkilisinden-savasa-hazirlik-uyarisi-googlea-kritik-soru-7725144",
-    "timestamp": 1797707962.0,
-    "datetime_str": "2026-12-19 19:19:22",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "Kocaeli’de kardeşler arasındaki tartışma ölümle sonuçlandı",
-    "link": "https://www.yenisafak.com/gundem/kocaelide-kardesler-arasindaki-tartisma-olumle-sonuclandi-4884231",
-    "timestamp": 1797707855.0,
-    "datetime_str": "2026-12-19 19:17:35",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Türkiye Gazetesi",
-    "title": "G.Saraylı yıldızdan sert öz eleştiri: \"Şanssızlık ve...",
-    "link": "https://www.turkiyegazetesi.com.tr/spor/galatasarayli-yildizdan-sert-oz-elestiri-sanssizlik-ve-aptallik-1837007",
-    "timestamp": 1797707823.0,
-    "datetime_str": "2026-12-19 19:17:03",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Karar",
-    "title": "Galatasaray'ın son 30 dakika kabusu",
-    "link": "https://www.karar.com/spor-haberleri/galatasarayin-son-30-dakika-kabusu-2091372",
-    "timestamp": 1797707820.0,
-    "datetime_str": "2026-12-19 19:17:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Aydınlık",
-    "title": "Bandırmaspor'dan ağır yenilgi: Esenler Erokspor 8 gol attı",
-    "link": "https://www.aydinlik.com.tr/haber/bandirmaspordan-agir-yenilgi-esenler-erokspor-8-gol-atti-604391",
-    "timestamp": 1797707762.0,
-    "datetime_str": "2026-12-19 19:16:02",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Habertürk",
-    "title": "\"Şampiyon olmak istiyoruz\"",
-    "link": "https://www.haberturk.com/spor/ugurcan-cakir-daha-fazlasini-yapip-sampiyon-olmak-istiyoruz-3936337",
-    "timestamp": 1797707718.0,
-    "datetime_str": "2026-12-19 19:15:18",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Aydınlık",
-    "title": "Anamur ve Bozyazı’da adli kolluk koordinasyonu değerlendirildi",
-    "link": "https://www.aydinlik.com.tr/haber/anamurda-adli-kolluk-koordinasyon-toplantisi-yapildi-604389",
-    "timestamp": 1797707700.0,
-    "datetime_str": "2026-12-19 19:15:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Sözcü Spor",
-    "title": "Kuzey ülkelerinden Putin’i çıldırtacak hamle: 4 ülke katılacak",
-    "link": "https://www.sozcu.com.tr/kuzey-ulkelerinden-putin-i-cildirtacak-hamle-4-ulke-katilacak-p392055",
-    "timestamp": 1797707697.0,
-    "datetime_str": "2026-12-19 19:14:57",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Diken",
-    "title": "Şiddet gören kadınların yüzde 87'si hiçbir kuruma gitmiyor: 'Tek bir soru hayat kurtarabilir'",
-    "link": "https://www.diken.com.tr/siddet-goren-kadinlarin-yuzde-87si-hicbir-kuruma-gitmiyor-tek-bir-soru-hayat-kurtarabilir/?utm_source=rss&utm_medium=rss&utm_campaign=siddet-goren-kadinlarin-yuzde-87si-hicbir-kuruma-gitmiyor-tek-bir-soru-hayat-kurtarabilir",
-    "timestamp": 1797707593.0,
-    "datetime_str": "2026-12-19 19:13:13",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Türkiye Gazetesi",
-    "title": "Sırbistan'daki patlamanın arkasında GRU mu var?",
-    "link": "https://www.turkiyegazetesi.com.tr/dunya/16-kisinin-oldugu-patlamada-gru-suphesi-abd-istihbarati-rusyayi-isaret-etti-1837006",
-    "timestamp": 1797707545.0,
-    "datetime_str": "2026-12-19 19:12:25",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Türkiye Gazetesi",
-    "title": "MECLİS'TE DİPLOMA KAVGASI!",
-    "link": "https://www.turkiyegazetesi.com.tr/gundem/mecliste-diploma-kavgasi-imamoglu-pankarti-acti-ortalik-karisti-1837005",
-    "timestamp": 1797707371.0,
-    "datetime_str": "2026-12-19 19:09:31",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "Barcelona - Real Sociedad CANLI S SPORTS İZLE || Barcelona - Real Sociedad maçı hangi kanalda, şifresiz canlı izleme linki var mı?",
-    "link": "https://www.yenisafak.com/spor/barcelona-real-sociedad-canli-s-sports-izle-barcelona-real-sociedad-maci-hangi-kanalda-sifresiz-canli-izleme-linki-var-mi-4884196",
-    "timestamp": 1797707340.0,
-    "datetime_str": "2026-12-19 19:09:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "OdaTV",
-    "title": "Hürmüz'de gerilim tırmanıyor: Tankerlerde peş peşe patlama",
-    "link": "https://www.odatv.com/dunya/hurmuzde-gerilim-tirmaniyor-tankerlerde-pes-pese-patlama-120176092",
-    "timestamp": 1797707170.0,
-    "datetime_str": "2026-12-19 19:06:10",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Türkiye Gazetesi",
-    "title": "Uçar, G.Saray'dan alınan puanın sırrını açıkladı",
-    "link": "https://www.turkiyegazetesi.com.tr/spor/ugur-ucar-galatasaraydan-alinan-puanin-sirrini-acikladi-1837004",
-    "timestamp": 1797707060.0,
-    "datetime_str": "2026-12-19 19:04:20",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Aydınlık",
-    "title": "Fransa'daki protestolarda 370 kişi gözaltına alındı",
-    "link": "https://www.aydinlik.com.tr/haber/fransa-protestolarinda-370-kisi-gozaltina-alindi-604388",
-    "timestamp": 1797706964.0,
-    "datetime_str": "2026-12-19 19:02:44",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "Trump'ın Eisenkot planı ortaya çıktı: Orta Doğu'da yeni hesaplar",
-    "link": "https://www.yenisafak.com/dunya/trumpin-eisenkot-plani-ortaya-cikti-orta-doguda-yeni-hesaplar-4884230",
-    "timestamp": 1797706953.0,
-    "datetime_str": "2026-12-19 19:02:33",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Hürriyet",
-    "title": "Uğur Uçar'dan Galatasaray analizi: 'Maçtan önce söylemiştim!'",
-    "link": "https://www.hurriyet.com.tr/sporarena/ugur-ucardan-galatasaray-analizi-mactan-once-soylemistim-43420271",
-    "timestamp": 1797706906.0,
-    "datetime_str": "2026-12-19 19:01:46",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Habertürk",
-    "title": "\"Berabere kalmak kaybetmek gibi\"",
-    "link": "https://www.haberturk.com/spor/lucas-torreira-bu-kulupte-berabere-kalinca-kaybetmis-gibi-bir-his-olusuyor-3936334",
-    "timestamp": 1797706789.0,
-    "datetime_str": "2026-12-19 18:59:49",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Cumhuriyet",
-    "title": "Okan Buruk'tan yedek kulübesi eleştirisi: 'Sane dışında oyuncu yok'",
-    "link": "https://www.cumhuriyet.com.tr/spor/okan-buruk-tan-yedek-kulubesi-elestirisi-sane-disinda-oyuncu-yok-2566440",
-    "timestamp": 1797706740.0,
-    "datetime_str": "2026-12-19 18:59:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "Roma - Juventus CANLI S SPORT 2 İZLE || Roma - Juventus maçı hangi kanalda, şifresiz canlı izleme linki var mı?",
-    "link": "https://www.yenisafak.com/spor/roma-juventus-canli-s-sport-2-izle-roma-juventus-maci-hangi-kanalda-sifresiz-canli-izleme-linki-var-mi-4884194",
-    "timestamp": 1797706740.0,
-    "datetime_str": "2026-12-19 18:59:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Türkiye Gazetesi",
-    "title": "Okan Buruk'tan transfer açıklaması: \"Önce göndermeliyiz\"",
-    "link": "https://www.turkiyegazetesi.com.tr/spor/okan-buruktan-transfer-aciklamasi-once-gondermeliyiz-1837003",
-    "timestamp": 1797706724.0,
-    "datetime_str": "2026-12-19 18:58:44",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Hürriyet",
-    "title": "Okan Buruk'tan Alanyaspor maçı sonrası transfer açıklaması!",
-    "link": "https://www.hurriyet.com.tr/sporarena/okan-buruktan-alanyaspor-maci-sonrasi-transfer-aciklamasi-43420275",
-    "timestamp": 1797706500.0,
-    "datetime_str": "2026-12-19 18:55:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Habertürk",
-    "title": "Oto galeride kundaklama şüphesi",
-    "link": "https://www.haberturk.com/gundem/avcilar-da-oto-galeride-cikan-yanginda-dort-otomobil-kullanilamaz-hale-geldi-3936333",
-    "timestamp": 1797706448.0,
-    "datetime_str": "2026-12-19 18:54:08",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Habertürk",
-    "title": "\"30 yıllık birikimimi sıfırladım\"",
-    "link": "https://www.haberturk.com/magazin/foto/ozcan-deniz-30-yillik-birikimimi-sifirladim-3936331",
-    "timestamp": 1797706447.0,
-    "datetime_str": "2026-12-19 18:54:07",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "Cumhurbaşkanı Erdoğan’ın ziyareti öncesi dikkat çeken paylaşım: Efelerin Efesi İzmir’e geliyor",
-    "link": "https://www.yenisafak.com/video/gundem/cumhurbaskani-erdoganin-ziyareti-oncesi-dikkat-ceken-paylasim-efelerin-efesi-izmire-geliyor-4884229",
-    "timestamp": 1797706387.0,
-    "datetime_str": "2026-12-19 18:53:07",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "OdaTV",
-    "title": "Galatasaray evinde Alanyaspor'a takıldı",
-    "link": "https://www.odatv.com/spor/galatasaray-evinde-alanyaspora-takildi-super-lig-galatasaray-1-1-alanyaspor-120176091",
-    "timestamp": 1797706311.0,
-    "datetime_str": "2026-12-19 18:51:51",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Yeni Şafak",
-    "title": "Okan Buruk'tan Alanyaspor maçı sonrası flaş açıklama: 'O maçlarda haketmiştik, bu maçta haketmedik!'",
-    "link": "https://www.yenisafak.com/spor/okan-buruktan-alanyaspor-maci-sonrasi-flas-aciklama-o-maclarda-haketmistik-bu-macta-haketmedik-4884228",
-    "timestamp": 1797706239.0,
-    "datetime_str": "2026-12-19 18:50:39",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Hürriyet",
-    "title": "Ismail Jakobs: 'Şanssızlık ve aptallık!'",
-    "link": "https://www.hurriyet.com.tr/sporarena/ismail-jakobs-sanssizlik-ve-aptallik-43420265",
-    "timestamp": 1797706034.0,
-    "datetime_str": "2026-12-19 18:47:14",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
-  },
-  {
-    "source": "Cumhuriyet",
-    "title": "Özgür Çelik: 'Partisiz, lidersiz, adaysız bir süreç organize etmeye çalışıyorlar'",
-    "link": "https://www.cumhuriyet.com.tr/turkiye/ozgur-celik-partisiz-lidersiz-adaysiz-bir-surec-organize-etmeye-calisiyorlar-2566431",
-    "timestamp": 1797706020.0,
-    "datetime_str": "2026-12-19 18:47:00",
-    "fetched_at": "2026-12-19T23:23:13.629564+00:00"
+    "fetched_at": "2026-12-20T02:15:37.886717+00:00"
   }
 ]
